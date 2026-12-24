@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jobair-hossain.github.io/PCL-Plastics/sitemap.xml
