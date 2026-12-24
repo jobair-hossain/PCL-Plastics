@@ -232,7 +232,7 @@ def about(p):
     t = p.t
     tl = "".join(f"<li><b>{p.n(y)}</b><h3>{t(h)}</h3><p>{t(x)}</p></li>" for y, h, x in TIME)
     tm = "".join(f'<li><div class="ph">{p.img(ph, t(nm), sizes="260px") if ph else f"<b aria-hidden=true>{ini}</b>"}</div><div><h3>{t(nm)}</h3><p>{t(ro)}</p></div></li>' for nm, ro, ph, ini in TEAM)
-    body = f'''{banner(p, "tunnel", t(ABOUT["h1"]), t(ABOUT["ban_p"]))}<section class="wrap abt"><div><h2>{t(HOME["film_h"])}</h2><p class="lead">{t(ABOUT["p"])}</p></div><figure>{p.img("pump-tubewell", "", lazy=False, sizes="(max-width:720px) 90vw, 560px")}</figure></section>
+    body = f'''{banner(p, "tunnel", t(ABOUT["h1"]), t(ABOUT["ban_p"]))}<section class="wrap abt"><div><h2>{t(ABOUT["intro_h"])}</h2><p class="lead">{t(ABOUT["p"])}</p></div><figure>{p.img("pump-tubewell", "", lazy=False, sizes="(max-width:720px) 90vw, 560px")}</figure></section>
 <section class="wrap team"><h2>{t(TEAM_H)}</h2><ul>{tm}</ul></section>
 <section class="tl"><div class="wrap"><h2>{t(ABOUT["time_h"])}</h2><ol>{tl}</ol></div></section>
 <section class="sec wrap duo"><figure>{p.img("tube-wells-range", t(PMAP["tube-wells"]["name"]), sizes="(max-width:720px) 90vw, 600px")}</figure><div><h2>{t(ABOUT["new_h"])}</h2><p>{t(ABOUT["new_p"])}</p>{p.btn(p.l("products/tube-wells/"), t(PMAP["tube-wells"]["name"]), "tubewell")}</div></section>

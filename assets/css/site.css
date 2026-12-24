@@ -177,3 +177,4 @@ circle.hole{fill:var(--card)}:root[data-theme=dark] .scene{filter:brightness(.86
 @media(hover:hover){.team li:hover{transform:translateY(-4px);border-color:var(--hi);box-shadow:0 14px 30px #0b292622}}
 @media(max-width:900px){.team ul{grid-template-columns:1fr}}@media(max-width:480px){.team li{grid-template-columns:38% 1fr}}
 @media(max-width:720px){.stage{margin-bottom:-3px}}
+@media(max-width:720px){.ban .btn.clear{background:rgb(var(--scr)/.86)}}
