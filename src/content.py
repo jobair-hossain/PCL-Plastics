@@ -1,7 +1,7 @@
 """All page text as (English, Bengali, Simplified Chinese)."""
 U = {
  "skip": ("Skip to content", "মূল অংশে যান", "跳到正文"),
- "nav_products": ("Products", "পণ্য", "产品"), "nav_tech": ("Sizes & guides", "মাপ ও নির্দেশিকা", "规格与指南"),
+ "nav_products": ("Products", "পণ্য", "产品"), "nav_tech": ("Size guide", "মাপের গাইড", "规格指南"),
  "nav_quality": ("Quality", "মান", "质量"), "nav_about": ("About", "আমাদের কথা", "关于我们"), "nav_contact": ("Contact", "যোগাযোগ", "联系我们"),
  "home": ("Home", "হোম", "首页"), "menu": ("Menu", "মেনু", "菜单"), "close": ("Close", "বন্ধ করুন", "关闭"), "language": ("Language", "ভাষা", "语言"),
  "call": ("Call", "কল করুন", "致电"), "call_us": ("Call us", "কল করুন", "致电我们"), "ask": ("Ask for a price", "দাম জানতে চান", "询价"), "see_products": ("See all products", "সব পণ্য দেখুন", "查看全部产品"),
@@ -14,11 +14,11 @@ U = {
 }
 HOME = {
  "ban_h": ("Pipes, fittings and pumps for all of Bangladesh", "সারা বাংলাদেশের জন্য পাইপ, ফিটিংস ও পাম্প", "管材、管件与水泵，服务孟加拉国全境"),
- "ban_p": ("uPVC pipe from our own automatic plant, and cast iron from our own foundry. Made in Bogura since 1985.", "নিজস্ব স্বয়ংক্রিয় কারখানার ইউপিভিসি পাইপ আর নিজস্ব ফাউন্ড্রির ঢালাই পণ্য। ১৯৮৫ সাল থেকে বগুড়ায় তৈরি।", "自有自动化工厂生产 UPVC 管材，自有铸造厂生产铸铁产品。自 1985 年起在博格拉制造。"),
+ "ban_p": ("We extrude uPVC pipe on our own automatic lines and cast tube-wells and pumps in our own foundry, all in Bogura.", "বগুড়ায় আমাদের নিজস্ব স্বয়ংক্রিয় লাইনে তৈরি হয় ইউপিভিসি পাইপ, আর নিজস্ব ফাউন্ড্রিতে ঢালাই হয় নলকূপ ও পাম্প।", "我们在博格拉用自有自动化生产线挤出 UPVC 管材，并在自有铸造厂铸造手压井与水泵。"),
  "title": ("PCL Plastics | uPVC pipes, fittings, tube-wells and pumps, Bangladesh", "পিসিএল প্লাস্টিকস | ইউপিভিসি পাইপ, ফিটিংস, নলকূপ ও পাম্প, বগুড়া", "PCL Plastics | 孟加拉国 UPVC 管材、管件、手压井与水泵制造商"),
  "desc": ("Bangladeshi maker of uPVC pipes, filters and fittings, tube-wells, centrifugal pumps and farm machinery. A trusted brand nationwide since 1985. Based in Bogura.", "ইউপিভিসি পাইপ, ফিল্টার, ফিটিংস, নলকূপ, সেন্ট্রিফিউগাল পাম্প ও কৃষি যন্ত্রপাতির বাংলাদেশি নির্মাতা। ১৯৮৫ সাল থেকে সারা দেশে বিশ্বস্ত নাম।", "孟加拉国 UPVC 管材、滤水管、管件、手压井、离心泵及农业机械制造商，自 1985 年起畅销全国，总部位于博格拉。"),
  "h1": ("Moving Bangladesh’s water since 1985", "১৯৮৫ থেকে বাংলার পানির পথে", "1985 年起，输水润泽孟加拉"),
- "lead": ("We make uPVC pipes, filters and fittings in Bogura, along with the cast-iron tube-wells and pumps that draw the water up.", "বগুড়ায় আমরা তৈরি করি ইউপিভিসি পাইপ, ফিল্টার ও ফিটিংস, আর মাটির নিচ থেকে পানি তোলার ঢালাই লোহার নলকূপ ও পাম্প।", "我们在博格拉生产 UPVC 管材、滤水管和管件，也制造把地下水提上来的铸铁手压井与水泵。"),
+ "lead": ("The pump that brings water up, the filter that keeps sand out, and the pipe that carries it to your tap or field. PCL makes all three in Bogura.", "যে পাম্প পানি তোলে, যে ফিল্টার বালি আটকায়, আর যে পাইপ পানি পৌঁছে দেয় আপনার কলে বা জমিতে, তিনটিই বগুড়ায় তৈরি করে পিসিএল।", "把水提上来的水泵、把沙子挡在外面的滤水管、把水送到水龙头或田间的管材，三者都由 PCL 在博格拉制造。"),
  "pump": ("Press the handle", "হাতল চাপুন", "按压手柄"), "pump_aria": ("Pump the tube-well handle", "নলকূপের হাতল চাপুন", "按压手压井手柄"),
  "find_h": ("What are you working on?", "আপনি কী কাজ করছেন?", "您要做什么工程？"),
  "find_p": ("Pick a job. The drawing shows where each part goes, and the list shows what to ask for.", "কাজ বেছে নিন। ছবিতে দেখুন কোন অংশ কোথায় বসে, আর তালিকায় দেখুন কী কী লাগবে।", "选择一项用途：图中显示各部件的位置，右侧列出所需产品。"),
@@ -29,7 +29,7 @@ HOME = {
  "why_h": ("Why builders and farmers choose uPVC", "নির্মাতা ও কৃষকেরা কেন ইউপিভিসি বেছে নেন", "建筑商和农户为何选择 UPVC"),
  "q_h": ("Made to published standards, tested by engineers", "স্বীকৃত মানে তৈরি, প্রকৌশলীদের পরীক্ষিত", "按公开标准生产，经工程院校检测"),
  "q_p": ("Our machinery can produce every type of uPVC pipe to BDS 1496, BS 3505, ISO 4422 and SS 213. The pipes have been tested at BUET and RUET, two of the country’s engineering universities.", "আমাদের যন্ত্রপাতি বিডিএস ১৪৯৬, বিএস ৩৫০৫, আইএসও ৪৪২২ ও এসএস ২১৩ মান মেনে সব ধরনের ইউপিভিসি পাইপ তৈরি করতে পারে। আমাদের পাইপ বুয়েট ও রুয়েটে পরীক্ষিত।", "我们的设备可按 BDS 1496、BS 3505、ISO 4422 和 SS 213 标准生产各类 UPVC 管材。产品经孟加拉国工程技术大学（BUET）和拉杰沙希工程技术大学（RUET）检测。"),
- "q_link": ("See certificates and licences", "সনদ ও লাইসেন্স দেখুন", "查看证书与许可"),
+ "q_link": ("See how we check quality", "মান যাচাই কীভাবে হয় দেখুন", "了解我们的质量把关"),
  "tool_h": ("Find the right wall thickness", "সঠিক পুরুত্ব খুঁজে নিন", "查找合适的壁厚"), "tool_p": ("Choose a size and pressure class to see the pipe’s dimensions.", "সাইজ ও প্রেশার ক্লাস বেছে নিলেই পাইপের মাপ দেখতে পাবেন।", "选择管径和压力等级，即可查看管材尺寸。"), "tool_link": ("Open the pipe size tool", "পাইপের মাপ দেখুন", "打开管材规格工具"),
  "cta_h": ("Tell us the size and the quantity", "শুধু সাইজ আর পরিমাণ জানান", "告诉我们规格和数量"), "cta_p": ("Dealers, builders, farmers and project engineers are all welcome. Call us, or send a short enquiry.", "ডিলার, নির্মাতা, কৃষক বা প্রকল্প প্রকৌশলী, সবাইকে স্বাগতম। কল করুন অথবা ছোট একটি বার্তা পাঠান।", "欢迎经销商、建筑商、农户和项目工程师垂询。请致电，或发送简短询价。"),
 }
@@ -44,10 +44,10 @@ FIND = [
 WHY = [
  ("shield", ("Resists chemicals and weather", "রাসায়নিক ও আবহাওয়া সহনশীল", "耐化学品、耐候"), ("It does not rust or scale the way metal pipe does.", "লোহার পাইপের মতো মরিচা ধরে না, স্তরও জমে না।", "不会像金属管那样生锈结垢。")),
  ("feather", ("Light to carry and lay", "হালকা, বসানো সহজ", "轻便易铺设"), ("Far lighter than steel or cast-iron pipe of the same size.", "একই মাপের লোহার পাইপের চেয়ে অনেক হালকা।", "比同规格钢管或铸铁管轻得多。")),
- ("bug", ("Free from bacteria and fungi attack", "ব্যাকটেরিয়া ও ছত্রাকমুক্ত", "不受细菌、真菌侵蚀"), ("The smooth wall gives them nothing to feed on.", "মসৃণ দেয়ালে এদের বেড়ে ওঠার সুযোগ নেই।", "内壁光滑，不为其提供养分。")),
+ ("bug", ("Resists bacteria and fungi", "ব্যাকটেরিয়া ও ছত্রাক প্রতিরোধী", "耐细菌与霉菌侵蚀"), ("The smooth wall gives them nothing to feed on.", "মসৃণ দেয়ালে এদের বেড়ে ওঠার সুযোগ নেই।", "内壁光滑，不为其提供养分。")),
  ("clock", ("Long service life", "দীর্ঘস্থায়ী", "使用寿命长"), ("Laid correctly, a line keeps working for years.", "ঠিকভাবে বসালে লাইন বছরের পর বছর চলে।", "正确铺设，可长年使用。")),
  ("tower", ("Suits multi-storey plumbing", "বহুতল ভবনে উপযোগী", "适用于多层建筑"), ("Pressure classes run from 6 bar upwards.", "প্রেশার ক্লাস শুরু ৬ বার থেকে।", "压力等级自 6 bar 起。")),
- ("flame", ("Does not feed a fire", "আগুন ছড়ায় না", "不助燃"), ("uPVC does not support combustion by itself.", "ইউপিভিসি নিজে থেকে জ্বলতে থাকে না।", "UPVC 离火自熄。")),
+ ("flame", ("Does not keep a fire going", "আগুন ছড়াতে সাহায্য করে না", "不助燃"), ("uPVC does not support combustion by itself.", "ইউপিভিসি নিজে থেকে জ্বলতে থাকে না।", "UPVC 离火自熄。")),
 ]
 PROCESS = [
  ("extrusion", ("Extrusion", "এক্সট্রুশন", "挤出成型"), ("Resin is melted through heated zones and drawn out as a continuous pipe.", "নিয়ন্ত্রিত তাপে রেজিন গলিয়ে একটানা পাইপ তৈরি হয়।", "树脂经多段加热熔融，连续挤出成管。")),
@@ -59,9 +59,9 @@ PROCESS = [
 ]
 # slug: icon, images, name, short, lead, uses[], notes[]
 PRODUCTS = [
- dict(slug="upvc-pipes", icon="pipe", imgs=["upvc-pipes", "pipes-white", "pipes-colour", "v-cutting"], fit="cover", tool="pipe",
+ dict(slug="upvc-pipes", icon="pipe", imgs=["upvc-pipes", "pipe-ends", "pipes-white", "pipes-colour"], fit="cover", tool="pipe",
   name=("uPVC pipes", "ইউপিভিসি পাইপ", "UPVC 管材"), short=("Pressure pipe for water, irrigation and industry, from ⅜ inch to 24 inch.", "পানি, সেচ ও শিল্পের জন্য প্রেশার পাইপ, ⅜ ইঞ্চি থেকে ২৪ ইঞ্চি।", "供水、灌溉及工业用承压管，⅜ 至 24 英寸。"),
-  lead=("Our main product. Pipes are extruded on automatic lines to BS 3505, ISO 4422, SS 213 and BDS 1496, and their quality has been tested by BUET and RUET. We can also make a size or wall thickness to your order.", "আমাদের প্রধান পণ্য। বিএস ৩৫০৫, আইএসও ৪৪২২, এসএস ২১৩ ও বিডিএস ১৪৯৬ মান মেনে স্বয়ংক্রিয় লাইনে তৈরি, বুয়েট ও রুয়েটে পরীক্ষিত। আপনার চাহিদামতো সাইজ ও পুরুত্বেও বানিয়ে দিই।", "我们的主打产品。管材在自动生产线上按 BS 3505、ISO 4422、SS 213 和 BDS 1496 标准挤出，经 BUET 与 RUET 检测；也可按您的要求定制管径和壁厚。"),
+  lead=("This is our main product. We extrude it on automatic lines to BS 3505, ISO 4422, SS 213 and BDS 1496, and engineers at BUET and RUET have tested its quality. Need a size or wall thickness outside the tables? We can make it to order.", "আমাদের প্রধান পণ্য। বিএস ৩৫০৫, আইএসও ৪৪২২, এসএস ২১৩ ও বিডিএস ১৪৯৬ মান মেনে স্বয়ংক্রিয় লাইনে তৈরি, বুয়েট ও রুয়েটে পরীক্ষিত। আপনার চাহিদামতো সাইজ ও পুরুত্বেও বানিয়ে দিই।", "我们的主打产品。管材在自动生产线上按 BS 3505、ISO 4422、SS 213 和 BDS 1496 标准挤出，经 BUET 与 RUET 检测；也可按您的要求定制管径和壁厚。"),
   uses=[("House, office and factory water supply", "বাসা, অফিস ও কারখানার পানি সরবরাহ", "住宅、办公楼与工厂供水"), ("Irrigation lines and tube-well columns", "সেচের লাইন ও নলকূপের পাইপ", "灌溉管路与井管"), ("Sewerage, drainage and industrial waste", "পয়োনিষ্কাশন, ড্রেনেজ ও শিল্পবর্জ্য", "污水、排水与工业废水"), ("Electric conduit, and gas lines where the project specification allows", "বৈদ্যুতিক কন্ডুইট এবং প্রকল্পের স্পেসিফিকেশন অনুমোদন করলে গ্যাস লাইন", "电线套管，以及项目规范允许的燃气管路")],
   notes=[("Flexes with normal ground movement", "মাটির স্বাভাবিক নড়াচড়া মানিয়ে নেয়", "可适应正常的地基位移"), ("Light, and easy to lay", "হালকা, বসানো সহজ", "重量轻，易于铺设"), ("Joined with solvent cement", "সলভেন্ট সিমেন্ট দিয়ে জোড়া", "使用溶剂胶粘接"), ("For cold water. Choose CPVC for hot lines", "ঠান্ডা পানির জন্য। গরম পানির লাইনে সিপিভিসি নিন", "适用于冷水；热水管路请选用 CPVC")]),
  dict(slug="upvc-fittings", icon="fitting", imgs=["upvc-fittings", "fittings-set", "fittings-grey", "fittings-dark"], fit="cover", tool="fittings",
@@ -69,37 +69,37 @@ PRODUCTS = [
   lead=("Injection-moulded fittings that turn, branch and join our pipes. Each one has a PCL product code, so you can order exactly what your drawing asks for.", "ইনজেকশন মোল্ডিংয়ে তৈরি ফিটিংস, যা দিয়ে পাইপ ঘোরানো, ভাগ করা ও জোড়া দেওয়া যায়। প্রতিটির পিসিএল কোড আছে, তাই নকশা মিলিয়ে অর্ডার দেওয়া সহজ।", "注塑成型管件，用于管路转向、分支和连接。每款均有 PCL 产品编码，可按图纸准确订货。"),
   uses=[("Soil and waste stacks in buildings", "ভবনের সয়েল ও বর্জ্য পাইপ", "建筑污水立管"), ("Kitchen and bathroom drains", "রান্নাঘর ও বাথরুমের ড্রেন", "厨卫排水"), ("Rainwater lines from the roof", "ছাদের বৃষ্টির পানির লাইন", "屋面雨水管")],
   notes=[("F/F means both ends are sockets. M/F means one plain end and one socket", "F/F মানে দুই প্রান্তেই সকেট। M/F মানে এক প্রান্ত প্লেইন, অন্যটি সকেট", "F/F 表示两端均为承口；M/F 表示一端插口、一端承口"), ("Door fittings have a cap for clearing blockages", "ডোর ফিটিংসে জ্যাম পরিষ্কারের ঢাকনা থাকে", "检修口管件设有疏通用盖"), ("88° bends give drains a natural fall", "৮৮° বেন্ডে ড্রেনের স্বাভাবিক ঢাল থাকে", "88° 弯头使排水自然形成坡度")]),
- dict(slug="filters", icon="filter", imgs=["filters", "factory-floor", "pipes-colour"], fit="cover", tool="",
+ dict(slug="filters", icon="filter", imgs=["filters", "filters-close"], fit="cover", tool="",
   name=("uPVC filters", "ইউপিভিসি ফিল্টার", "UPVC 滤水管"), short=("Slotted well screens that let water in and keep sand out.", "খাঁজকাটা ফিল্টার, পানি ঢোকে, বালি আটকায়।", "开缝井用滤水管，进水挡沙。"),
   lead=("The filter sits at the bottom of a tube-well or irrigation bore, inside the water-bearing sand. Fine slots cut into the pipe let clean water through. Ours are made on the same plant as our pipes.", "নলকূপ বা সেচ কূপের একেবারে নিচে, পানিবাহী বালির স্তরে বসে ফিল্টার। পাইপের সূক্ষ্ম খাঁজ দিয়ে পরিষ্কার পানি ঢোকে। পাইপের একই প্ল্যান্টে এগুলো তৈরি হয়।", "滤水管位于手压井或灌溉井底部的含水沙层中，管壁细缝让清水通过。与我们的管材在同一工厂生产。"),
   uses=[("Household tube-wells", "বাসাবাড়ির নলকূপ", "家用手压井"), ("Shallow and deep irrigation wells", "অগভীর ও গভীর সেচ নলকূপ", "浅层与深层灌溉井")],
   notes=[("Does not rust underground", "মাটির নিচে মরিচা ধরে না", "地下不生锈"), ("Tell us the bore size and the sand type so we can advise you", "সঠিক পরামর্শের জন্য বোরের মাপ ও বালির ধরন জানান", "请告知井径和沙质，便于我们推荐")]),
- dict(slug="threaded-fittings", icon="thread", imgs=["threaded-fittings", "fittings-white", "fittings-range"], fit="cover", tool="",
+ dict(slug="threaded-fittings", icon="thread", imgs=["threaded-fittings", "threads-close", "fittings-white", "fittings-range"], fit="cover", tool="",
   name=("Threaded fittings", "থ্রেডেড ফিটিংস", "螺纹管件"), short=("Screwed adaptors and sockets for taps, valves and pumps.", "কল, ভালভ ও পাম্পের জন্য প্যাঁচওয়ালা অ্যাডাপ্টর ও সকেট।", "用于水龙头、阀门和水泵的螺纹接头。"),
   lead=("Use these wherever a joint has to come apart again. One side takes the uPVC pipe and the other screws onto a tap, valve, meter or metal pipe.", "যেখানে জোড়া আবার খুলতে হতে পারে, সেখানে এগুলো ব্যবহার করুন। এক পাশে ইউপিভিসি পাইপ, অন্য পাশ প্যাঁচ দিয়ে কল, ভালভ, মিটার বা ধাতব পাইপে লাগে।", "用于需要拆卸的接头：一端连接 UPVC 管，另一端旋接水龙头、阀门、水表或金属管。"),
   uses=[("Taps, showers and washbasins", "কল, শাওয়ার ও বেসিন", "水龙头、淋浴与洗手盆"), ("Pump, tank and meter connections", "পাম্প, ট্যাংক ও মিটারের সংযোগ", "水泵、水箱与水表连接"), ("Joining plastic pipe to metal pipe", "প্লাস্টিক ও ধাতব পাইপের জোড়া", "塑料管与金属管转接")],
   notes=[("Seal the thread with PTFE tape", "প্যাঁচে থ্রেড টেপ ব্যবহার করুন", "螺纹处缠生料带密封"), ("Tighten by hand first, then a little more with a wrench", "আগে হাতে, পরে রেঞ্চ দিয়ে সামান্য শক্ত করুন", "先用手拧紧，再用扳手稍加紧固")]),
- dict(slug="cpvc-fittings", icon="hot", imgs=["cpvc-fittings", "cpvc-range"], fit="contain", tool="",
+ dict(slug="cpvc-fittings", icon="hot", imgs=["cpvc-fittings", "cpvc-range"], fit="cover", tool="",
   name=("CPVC fittings", "সিপিভিসি ফিটিংস", "CPVC 管件"), short=("Cream-coloured fittings for hot and cold water lines.", "গরম ও ঠান্ডা পানির লাইনের ক্রিম রঙের ফিটিংস।", "冷热水管路用米色管件。"),
   lead=("CPVC keeps its strength at temperatures that would soften ordinary uPVC. That makes it the plastic to use between the geyser and the tap.", "যে তাপে সাধারণ ইউপিভিসি নরম হয়ে যায়, সেখানেও সিপিভিসি শক্ত থাকে। তাই গিজার থেকে কল পর্যন্ত এটিই উপযুক্ত।", "在普通 UPVC 会变软的温度下，CPVC 仍能保持强度，适用于热水器到龙头之间的管路。"),
   uses=[("Geyser and shower lines", "গিজার ও শাওয়ারের লাইন", "热水器与淋浴管路"), ("Hot and cold supply in flats and hotels", "ফ্ল্যাট ও হোটেলের গরম-ঠান্ডা পানি", "公寓与酒店冷热水供应")],
   notes=[("Elbows, tees, sockets, unions, valves and brass-threaded adaptors", "এলবো, টি, সকেট, ইউনিয়ন, ভালভ ও পিতলের প্যাঁচওয়ালা অ্যাডাপ্টর", "弯头、三通、直接、活接、阀门及铜螺纹接头"), ("Use CPVC cement, not uPVC cement", "ইউপিভিসি নয়, সিপিভিসি সিমেন্ট ব্যবহার করুন", "请使用 CPVC 专用胶，不可用 UPVC 胶")]),
- dict(slug="bathroom-holders", icon="hook", imgs=["bathroom-holders", "bathroom-green"], fit="contain", tool="",
+ dict(slug="bathroom-holders", icon="hook", imgs=["bathroom-holders", "bathroom-green"], fit="cover", tool="",
   name=("Bathroom holders", "বাথরুম হোল্ডার", "浴室挂件"), short=("Shelves, soap dishes, towel rails and hooks in matching sets.", "শেলফ, সাবানদানি, তোয়ালে রেইল ও হুকের মিলানো সেট।", "置物架、皂盒、毛巾架与挂钩成套供应。"),
-  lead=("Plastic bathroom accessories in matching sets. They do not rust in a wet room and they wipe clean.", "একই নকশার প্লাস্টিকের বাথরুম সামগ্রী। ভেজা বাথরুমেও মরিচা ধরে না, মুছলেই পরিষ্কার।", "成套塑料浴室配件，潮湿环境不生锈，一擦即净。"),
+  lead=("Everything a washroom wall needs, moulded to match. There is nothing to rust, and a quick wipe keeps the set clean.", "বাথরুমের দেয়ালে যা যা লাগে, সব এক রঙে, এক নকশায়। মরিচা ধরার কিছু নেই, মুছলেই পরিষ্কার।", "浴室墙面所需的挂件，成套注塑、风格统一。不会生锈，一擦即净。"),
   uses=[("Homes and flats", "বাসা ও ফ্ল্যাট", "住宅与公寓"), ("Hostels, hotels and offices", "হোস্টেল, হোটেল ও অফিস", "宿舍、酒店与办公楼")],
   notes=[("Set pieces: shelf, drawer shelf, soap dish, tumbler holder, towel rail and hook rail", "সেটে থাকে শেলফ, ড্রয়ার শেলফ, সাবানদানি, গ্লাস হোল্ডার, তোয়ালে রেইল ও হুক", "套装含置物架、抽屉架、皂盒、杯架、毛巾架与挂钩"), ("Ask us which colours are in stock", "কোন রং আছে জেনে নিন", "颜色与库存请咨询我们")]),
- dict(slug="tube-wells", icon="tubewell", imgs=["tube-well", "tube-wells-range", "v-tubewells", "v-foundry"], fit="contain", tool="",
+ dict(slug="tube-wells", icon="tubewell", imgs=["tube-well", "tube-well-head", "tube-wells-range"], fit="cover", tool="",
   name=("Tube-wells", "নলকূপ", "手压井"), short=("Cast-iron hand pumps, sold under the PCL name since 1985.", "ঢালাই লোহার হস্তচালিত নলকূপ, ১৯৮৫ সাল থেকে পিসিএল নামে।", "铸铁手压泵，自 1985 年起以 PCL 品牌销售。"),
   lead=("PCL hand tube-wells are cast, ground and painted at Northern Engineering Works, our sister concern. We have sold them across the country since 1985, in every common size.", "আমাদের সহযোগী প্রতিষ্ঠান নর্দান ইঞ্জিনিয়ারিং ওয়ার্কসে পিসিএল নলকূপ ঢালাই, ঘষামাজা ও রং করা হয়। ১৯৮৫ সাল থেকে সব প্রচলিত সাইজে সারা দেশে বিক্রি হচ্ছে।", "PCL 手压井由姊妹企业 Northern Engineering Works 铸造、打磨并涂装。自 1985 年起行销全国，常用规格齐全。"),
   uses=[("Drinking and household water in villages", "গ্রামে খাবার ও গৃহস্থালির পানি", "乡村饮用与生活用水"), ("Schools, mosques and markets", "স্কুল, মসজিদ ও বাজার", "学校、清真寺与集市"), ("Backup supply when the power fails", "বিদ্যুৎ না থাকলে বিকল্প পানি", "停电时的备用水源")],
   notes=[("Spare parts are available", "যন্ত্রাংশ পাওয়া যায়", "供应备件"), ("Have a new well tested for arsenic before drinking from it", "নতুন নলকূপের পানি পানের আগে আর্সেনিক পরীক্ষা করান", "新井饮用前请检测砷含量")]),
- dict(slug="centrifugal-pumps", icon="pump", imgs=["centrifugal-pump", "centrifugal-pump-2", "pump-tubewell"], fit="contain", tool="",
+ dict(slug="centrifugal-pumps", icon="pump", imgs=["centrifugal-pump", "centrifugal-pump-2", "pump-tubewell"], fit="cover", tool="",
   name=("Centrifugal pumps", "সেন্ট্রিফিউগাল পাম্প", "离心泵"), short=("Cast-iron pumps that move a lot of water to the field.", "জমিতে বেশি পানি তোলার ঢালাই লোহার পাম্প।", "大流量田间灌溉用铸铁泵。"),
   lead=("Driven by an engine or motor, these pumps lift water from shallow wells, canals and ponds for irrigation. They are made in our own foundry and workshop, and we supply the spares.", "ইঞ্জিন বা মোটরে চালিত এই পাম্প অগভীর নলকূপ, খাল ও পুকুর থেকে সেচের পানি তোলে। আমাদের নিজস্ব ফাউন্ড্রি ও ওয়ার্কশপে তৈরি, যন্ত্রাংশও দিই।", "由发动机或电机驱动，从浅井、水渠和池塘提水灌溉。由自有铸造车间生产，并供应备件。"),
   uses=[("Shallow tube-well irrigation", "অগভীর নলকূপের সেচ", "浅井灌溉"), ("Lifting from canals, rivers and ponds", "খাল, নদী ও পুকুর থেকে পানি তোলা", "渠、河、塘提水"), ("Draining low ground and fish ponds", "নিচু জমি ও মাছের পুকুরের পানি নামানো", "低洼地与鱼塘排水")],
   notes=[("Fill the casing with water before you start it", "চালুর আগে পাম্পে পানি ভরে নিন", "启动前请先灌泵"), ("Tell us the lift height and the pipe size when you ask for a price", "দাম জানার সময় পানি তোলার উচ্চতা ও পাইপের সাইজ বলুন", "询价时请告知扬程和管径")]),
- dict(slug="agro-machinery", icon="gear", imgs=["rice-huller", "liners"], fit="contain", tool="",
+ dict(slug="agro-machinery", icon="gear", imgs=["rice-huller", "liners"], fit="cover", tool="",
   name=("Farm machinery & castings", "কৃষি যন্ত্রপাতি ও ঢালাই পণ্য", "农机与铸件"), short=("Rice hullers, engine liners and pistons, and castings to order.", "রাইস হলার, লাইনার-পিস্টন ও অর্ডারমতো ঢালাই।", "碾米机、缸套活塞及定制铸件。"),
   lead=("Northern Engineering Works runs a light engineering workshop and foundry. It makes rice hullers (husking machines), liners and pistons for shallow and deep-well engines, and other castings to order.", "নর্দান ইঞ্জিনিয়ারিং ওয়ার্কসের আছে লাইট ইঞ্জিনিয়ারিং ওয়ার্কশপ ও ফাউন্ড্রি। এখানে তৈরি হয় রাইস হলার (ধান ভাঙার মেশিন), শ্যালো ও ডিপ ইঞ্জিনের লাইনার-পিস্টন এবং অর্ডারমতো অন্যান্য ঢালাই পণ্য।", "Northern Engineering Works 拥有轻工机加工车间和铸造车间，生产碾米机、浅井与深井发动机缸套和活塞，并承接定制铸件。"),
   uses=[("Rice mills and village husking", "চালকল ও গ্রামের ধান ভাঙা", "碾米厂与乡村碾米"), ("Repairing irrigation engines", "সেচ ইঞ্জিন মেরামত", "灌溉发动机维修"), ("Spare parts for jute and textile mills", "পাট ও টেক্সটাইল মিলের যন্ত্রাংশ", "黄麻厂与纺织厂备件")],
@@ -111,7 +111,7 @@ PL = {
  "h1": ("Products", "আমাদের পণ্য", "产品中心"), "p": ("Pipes and fittings come from our plastics plant. Tube-wells, pumps and machinery come from our foundry.", "পাইপ ও ফিটিংস আসে আমাদের প্লাস্টিক প্ল্যান্ট থেকে। নলকূপ, পাম্প ও যন্ত্রপাতি আসে আমাদের ফাউন্ড্রি থেকে।", "管材管件来自我们的塑料工厂；手压井、水泵和机械来自我们的铸造车间。"),
  "all": ("All", "সব", "全部"), "plastic": ("Plastic", "প্লাস্টিক", "塑料制品"), "iron": ("Cast iron", "ঢালাই লোহা", "铸铁制品"), "filter_l": ("Filter products", "পণ্য বাছাই", "筛选产品"),
  "uses": ("Used for", "যেখানে ব্যবহার হয়", "用途"), "notes": ("Good to know", "জেনে রাখুন", "使用须知"), "other": ("Other products", "অন্যান্য পণ্য", "其他产品"), "ask_this": ("Ask about this product", "এই পণ্যের দাম জানুন", "咨询此产品"),
- "photo": ("Photo", "ছবি", "图片"), "fit_h": ("Codes and dimensions", "কোড ও মাপ", "编码与尺寸"), "fit_p": ("Choose a fitting. The letters in the table match the drawing, in millimetres.", "একটি ফিটিং বেছে নিন। টেবিলের অক্ষরগুলো নকশার সঙ্গে মেলে, মাপ মিলিমিটারে।", "选择管件。表中字母与图纸对应，单位为毫米。"),
+ "photo": ("Picture", "ছবি", "图片"), "fit_h": ("Codes and dimensions", "কোড ও মাপ", "编码与尺寸"), "fit_p": ("Choose a fitting. The letters in the table match the drawing, in millimetres.", "একটি ফিটিং বেছে নিন। টেবিলের অক্ষরগুলো নকশার সঙ্গে মেলে, মাপ মিলিমিটারে।", "选择管件。表中字母与图纸对应，单位为毫米。"),
  "code": ("Product code", "পণ্যের কোড", "产品编码"), "size": ("Size, mm (inch)", "সাইজ, মিমি (ইঞ্চি)", "规格 mm（英寸）"), "size_link": ("See all pipe sizes and pressure classes", "সব সাইজ ও প্রেশার ক্লাস দেখুন", "查看全部规格与压力等级"),
 }
 TECH = {
@@ -125,7 +125,7 @@ TECH = {
  "wait": [("30 s", "৩০ সে.", "30 秒"), ("Hold the joint still", "জোড়া ধরে রাখুন", "按住接头"), ("2 h", "২ ঘণ্টা", "2 小时"), ("Leave it to gain strength", "শক্ত হতে দিন", "静置增强"), ("24 h", "২৪ ঘণ্টা", "24 小时"), ("Test with water", "পানি দিয়ে পরীক্ষা", "通水测试")],
  "cem_h": ("How much solvent cement?", "কতটা সলভেন্ট সিমেন্ট লাগবে?", "需要多少溶剂胶？"), "cem_p": ("Based on the catalogue’s guide amount for each joint.", "ক্যাটালগে দেওয়া প্রতি জোড়ার পরিমাণ অনুযায়ী।", "依据目录中每个接头的参考用量。"), "joints": ("Number of joints", "জোড়ার সংখ্যা", "接头数量"), "need": ("You need about", "আপনার লাগবে প্রায়", "约需"), "gram": ("g", "গ্রাম", "克"), "perj": ("per joint", "প্রতি জোড়ায়", "每个接头"),
  "tab_h": ("Full size tables", "সম্পূর্ণ মাপের তালিকা", "完整规格表"), "iso_cap": ("ISO 4422:1996. Nominal wall thickness, mm", "আইএসও ৪৪২২:১৯৯৬। নমিনাল পুরুত্ব, মিমি", "ISO 4422:1996，公称壁厚（mm）"), "bs_cap": ("BS 3505. Wall thickness, minimum to maximum, mm", "বিএস ৩৫০৫। পুরুত্ব, সর্বনিম্ন থেকে সর্বোচ্চ, মিমি", "BS 3505，壁厚最小值至最大值（mm）"), "nod": ("Nominal OD, mm", "নমিনাল বাইরের ব্যাস, মিমি", "公称外径 mm"), "inch": ("Size, inch", "সাইজ, ইঞ্চি", "规格（英寸）"), "odr": ("Outside diameter, mm", "বাইরের ব্যাস, মিমি", "外径 mm"),
- "faq_h": ("Common questions", "সাধারণ প্রশ্ন", "常见问题"), "cat_h": ("The printed catalogue", "ছাপা ক্যাটালগ", "印刷版目录"), "cat_p": ("Company history, size tables, fitting codes and machinery in one file.", "কোম্পানির ইতিহাস, মাপের তালিকা, ফিটিংসের কোড ও যন্ত্রপাতি, সব এক ফাইলে।", "公司历史、规格表、管件编码与机械产品，尽在一个文件。"),
+ "faq_h": ("Common questions", "সাধারণ প্রশ্ন", "常见问题"), "cat_h": ("The PCL catalogue", "পিসিএল ক্যাটালগ", "PCL 产品目录"), "cat_p": ("Company history, size tables, fitting codes and machinery, all in 11 pages you can read here.", "প্রতিষ্ঠানের ইতিহাস, মাপের তালিকা, ফিটিংসের কোড ও যন্ত্রপাতি, ১১ পাতায়, এখানেই পড়া যায়।", "公司历史、规格表、管件编码与机械设备，共 11 页，可在线阅读。"),
 }
 STEPS = [("saw", ("Cut square", "সোজা করে কাটুন", "平直切割"), ("Cut the pipe squarely and remove all burrs.", "পাইপ সোজা করে কেটে কিনারার আঁশ পরিষ্কার করুন।", "将管材切平，去除全部毛刺。")),
  ("cloth", ("Clean both parts", "দুই অংশ পরিষ্কার করুন", "清洁两端"), ("Make both surfaces free from water, grease and dirt.", "দুই পৃষ্ঠ থেকে পানি, তেল ও ময়লা মুছে ফেলুন।", "确保两个粘接面无水、无油、无尘。")),
@@ -145,9 +145,9 @@ QUAL = {
  "tender_h": ("Buying for a tender or project?", "টেন্ডার বা প্রকল্পের জন্য কিনছেন?", "用于投标或工程项目？"),
  "tender_p": ("Send these four details and we can answer in one reply.", "এই চারটি তথ্য পাঠান, এক উত্তরেই সব জানাতে পারব।", "请提供以下四项信息，便于我们一次性答复。"),
  "std_p": ("Our machinery can produce uPVC pipe to each of these.", "আমাদের যন্ত্রপাতিতে এর প্রতিটি মানে ইউপিভিসি পাইপ তৈরি করা যায়।", "我们的设备可按以下各项标准生产 UPVC 管材。"),
- "title": ("Quality, ISO certificates and BSTI licence | PCL Plastics", "মান, আইএসও সনদ ও বিএসটিআই লাইসেন্স | পিসিএল প্লাস্টিকস", "质量、ISO 证书与 BSTI 许可 | PCL Plastics"),
- "desc": ("Standards PCL pipes are made to, tests at BUET and RUET, and copies of our ISO 9001, 14001 and 45001 certificates and BSTI licence.", "পিসিএল পাইপের মান, বুয়েট ও রুয়েটের পরীক্ষা এবং আইএসও ৯০০১, ১৪০০১, ৪৫০০১ সনদ ও বিএসটিআই লাইসেন্সের কপি।", "PCL 管材执行标准、BUET 与 RUET 检测，以及 ISO 9001、14001、45001 证书和 BSTI 许可副本。"),
- "h1": ("Quality you can check", "মান, যা যাচাই করা যায়", "可查证的质量"), "p": ("The standards we build to, who has tested our pipe, and the paperwork behind it.", "আমরা কোন মান মেনে তৈরি করি, কে পরীক্ষা করেছে, আর তার কাগজপত্র।", "我们执行的标准、检测机构及相关文件。"),
+ "title": ("Quality and pipe markings | PCL Plastics", "মান ও পাইপের চিহ্ন | পিসিএল প্লাস্টিকস", "质量与管材标识 | PCL Plastics"),
+ "desc": ("The standards PCL uPVC pipes are made to, tests at BUET and RUET, and how to read the marks printed on a pipe.", "পিসিএল ইউপিভিসি পাইপ কোন মান মেনে তৈরি, বুয়েট ও রুয়েটে পরীক্ষা, আর পাইপে ছাপা চিহ্ন পড়ার নিয়ম।", "PCL UPVC 管材遵循的标准、在 BUET 与 RUET 的检测，以及如何读懂管上印刷的标识。"),
+ "h1": ("Quality you can check", "মান, যা যাচাই করা যায়", "可查证的质量"), "p": ("The standards we work to, the engineers who tested our pipe, and how to read the marks printed on it.", "কোন মান মেনে আমরা কাজ করি, কোন প্রকৌশলীরা পাইপ পরীক্ষা করেছেন, আর পাইপে ছাপা চিহ্ন কীভাবে পড়বেন।", "我们遵循的标准、检测过我们管材的工程院校，以及如何读懂管上的印字。"),
  "std_h": ("Standards for our uPVC pipe", "আমাদের ইউপিভিসি পাইপের মান", "UPVC 管材执行标准"), "test_h": ("Tested at two engineering universities", "দুটি প্রকৌশল বিশ্ববিদ্যালয়ে পরীক্ষিত", "两所工程大学检测"), "test_p": ("The standard and quality of our uPVC pipe have been tested by Bangladesh University of Engineering and Technology (BUET) and Rajshahi University of Engineering & Technology (RUET).", "আমাদের ইউপিভিসি পাইপের মান পরীক্ষা করেছে বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় (বুয়েট) ও রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (রুয়েট)।", "我们的 UPVC 管材经孟加拉国工程技术大学（BUET）和拉杰沙希工程技术大学（RUET）检测。"),
  "cert_h": ("Certificates and licences", "সনদ ও লাইসেন্স", "证书与许可"), "cert_p": ("Select a document to read it. The dates are those printed on each copy. Please ask us for the current certificate before a tender.", "পড়তে যেকোনো নথিতে চাপুন। তারিখগুলো প্রতিটি কপিতে ছাপা তারিখ। টেন্ডারের আগে হালনাগাদ সনদ আমাদের কাছে চেয়ে নিন।", "点击文件查看。日期以各副本所印为准；投标前请向我们索取最新证书。"),
  "period": ("Period shown", "উল্লিখিত মেয়াদ", "所示有效期"), "open": ("Open", "খুলুন", "查看"), "rd_h": ("Research and development", "গবেষণা ও উন্নয়ন", "研发"), "rd_p": ("We study what the market needs and keep improving our products to match. Trained, experienced staff work on this all year.", "আমরা নিয়মিত বাজারের চাহিদা দেখি এবং সে অনুযায়ী পণ্যের মান উন্নত করি। অভিজ্ঞ ও প্রশিক্ষিত কর্মীরা সারা বছর এ কাজে যুক্ত।", "我们持续研究市场需求并改进产品，由经验丰富、训练有素的专业人员常年负责。"),
@@ -176,7 +176,7 @@ CON = {
  "note": ("This opens your own email or messaging app with the enquiry filled in. Nothing is stored on this website.", "আপনার ইমেইল বা মেসেজ অ্যাপ লেখাসহ খুলবে। এই ওয়েবসাইটে কিছুই জমা থাকে না।", "将打开您的邮件或短信应用并自动填好内容。本网站不保存任何信息。"),
  "err": ("Add your name and phone number so we can reply.", "উত্তর দেওয়ার জন্য আপনার নাম ও ফোন নম্বর দিন।", "请填写姓名和电话，便于我们回复。"), "copied": ("Copied. Paste it into any message.", "কপি হয়েছে। যেকোনো মেসেজে পেস্ট করুন।", "已复制，可粘贴到任意消息中。"), "opened": ("Your app should now be open. If it is not, copy the text instead.", "আপনার অ্যাপ খুলে যাওয়ার কথা। না খুললে লেখা কপি করুন।", "应用应已打开；如未打开，请改用复制文字。"), "subject": ("Enquiry for PCL Plastics", "পিসিএল প্লাস্টিকসে অনুসন্ধান", "PCL Plastics 询价"), "map": ("Open in Google Maps", "গুগল ম্যাপে দেখুন", "在谷歌地图中打开"),
 }
-NF = {"title": ("Page not found | PCL Plastics", "", ""), "h": ("This pipe leads nowhere", "এই পাতাটি পাওয়া যায়নি", "页面不存在"), "p": ("The page may have moved. Try the home page or the product list.", "পাতাটি সরানো হয়ে থাকতে পারে। হোম পাতায় ফিরে যান।", "页面可能已移动，请返回首页。")}
+NF = {"title": ("Page not found | PCL Plastics", "", ""), "h": ("We could not find that page", "পাতাটি খুঁজে পাওয়া যায়নি", "找不到该页面"), "p": ("The page may have moved. Try the home page or the product list.", "পাতাটি সরানো হয়ে থাকতে পারে। হোম পাতায় ফিরে যান।", "页面可能已移动，请返回首页。")}
 
 # quality page: the printed line on a pipe. (key, printed text, heading, explanation)
 MARKS = [
@@ -193,3 +193,32 @@ TENDER = [
  ("pin", ("Delivery place", "ডেলিভারির স্থান", "交货地点"), ("District, and the date you need it", "জেলা এবং কবে লাগবে", "所在地区及需要的日期")),
 ]
 UNIS = [("BUET", ("Bangladesh University of Engineering and Technology, Dhaka", "বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়, ঢাকা", "孟加拉国工程技术大学，达卡")), ("RUET", ("Rajshahi University of Engineering & Technology, Rajshahi", "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়, রাজশাহী", "拉杰沙希工程技术大学，拉杰沙希"))]
+
+# ---- navigation, themes, catalogue reader, certificates page ----
+U.update({"nav_home": ("Home", "হোম", "首页"), "nav_certs": ("Certificates", "সনদ", "证书"), "nav_cat": ("Catalogue", "ক্যাটালগ", "产品目录"), "read_cat": ("Read the catalogue", "ক্যাটালগ পড়ুন", "在线阅读目录"), "dl": ("Download PDF", "পিডিএফ ডাউনলোড", "下载 PDF"),
+ "to_day": ("Daylight mode", "দিনের আলো মোড", "日间模式"), "to_night": ("Dark mode", "ডার্ক মোড", "深色模式"), "illus": ("Product illustration. Colours and small details can differ on the goods supplied.", "পণ্যের চিত্ররূপ। সরবরাহ করা পণ্যের রং ও খুঁটিনাটি কিছুটা আলাদা হতে পারে।", "产品效果图。实际供货的颜色与细节可能略有不同。")})
+CATS = {"title": ("Product catalogue: read online or download | PCL Plastics", "পণ্য ক্যাটালগ: অনলাইনে পড়ুন বা ডাউনলোড করুন | পিসিএল প্লাস্টিকস", "产品目录：在线阅读或下载 | PCL Plastics"),
+ "desc": ("Read the PCL Plastics catalogue online: uPVC pipe size tables, fitting codes, joining guide and foundry products. 11 pages, or download the PDF.", "পিসিএল প্লাস্টিকসের ক্যাটালগ অনলাইনে পড়ুন: পাইপের মাপ, ফিটিংসের কোড, জোড়া দেওয়ার নিয়ম ও ফাউন্ড্রির পণ্য। ১১ পাতা, পিডিএফও আছে।", "在线阅读 PCL Plastics 产品目录：UPVC 管材规格表、管件编码、连接方法与铸造产品。共 11 页，亦可下载 PDF。"),
+ "h1": ("The PCL catalogue", "পিসিএল ক্যাটালগ", "PCL 产品目录"), "p": ("Turn the pages here, zoom in on a size table, or keep a copy on your phone.", "এখানেই পাতা উল্টান, মাপের তালিকা বড় করে দেখুন, অথবা ফোনে রেখে দিন।", "在此翻页阅读，放大查看规格表，或保存到手机。"),
+ "home_h": ("Every size and code, in one catalogue", "সব মাপ ও কোড, এক ক্যাটালগে", "全部规格与编码，尽在一册"), "home_p": ("Open it here and turn the pages. You will find pipe size tables, fitting codes, the joining guide and our foundry range.", "এখানেই খুলে পাতা উল্টে দেখুন। আছে পাইপের মাপের তালিকা, ফিটিংসের কোড, জোড়া দেওয়ার নিয়ম আর ফাউন্ড্রির পণ্য।", "直接在线翻阅：管材规格表、管件编码、连接方法以及铸造产品系列。"),
+ "prev": ("Previous page", "আগের পাতা", "上一页"), "next": ("Next page", "পরের পাতা", "下一页"), "zin": ("Zoom in", "বড় করুন", "放大"), "zout": ("Zoom out", "ছোট করুন", "缩小"), "full": ("Full screen", "পুরো পর্দা", "全屏"), "page": ("Page", "পাতা", "第"), "of": ("of", "/", "/"),
+ "contents": ("Contents", "সূচিপত্র", "目录"), "tip": ("Double-click a page to zoom in, then drag to move around. On a phone, swipe to turn the page.", "পাতায় ডাবল ক্লিক করলে বড় হবে, তারপর টেনে সরান। ফোনে আঙুল টেনে পাতা উল্টান।", "双击页面可放大，拖动可移动。手机上左右滑动即可翻页。"),
+ "note": ("The catalogue is in English. It was printed before we updated our address and phone numbers, so please use the ones on our contact page.", "ক্যাটালগটি ইংরেজিতে। ঠিকানা ও ফোন নম্বর হালনাগাদের আগে এটি ছাপা হয়েছিল, তাই যোগাযোগ পাতার ঠিকানা ও নম্বর ব্যবহার করুন।", "目录为英文版，印制时间早于地址与电话更新，请以“联系我们”页面的信息为准。")}
+CATP = [(("Cover", "প্রচ্ছদ", "封面"), ("PCL uPVC pipes, filters and fittings.", "পিসিএল ইউপিভিসি পাইপ, ফিল্টার ও ফিটিংস।", "PCL UPVC 管材、滤水管与管件。")),
+ (("Inside the plant", "কারখানার ভেতরে", "工厂实景"), ("Photographs of the pipe and fittings plant.", "পাইপ ও ফিটিংস কারখানার ছবি।", "管材与管件工厂照片。")),
+ (("Company and pipe uses", "প্রতিষ্ঠান ও পাইপের ব্যবহার", "公司简介与管材用途"), ("A short history, and where uPVC pipe is used.", "সংক্ষিপ্ত ইতিহাস, আর ইউপিভিসি পাইপ কোথায় ব্যবহার হয়।", "公司简史，以及 UPVC 管材的应用场合。")),
+ (("Advantages of uPVC", "ইউপিভিসির সুবিধা", "UPVC 的优点"), ("Why uPVC, our research work, and joining basics.", "কেন ইউপিভিসি, আমাদের গবেষণা আর জোড়া দেওয়ার মূল কথা।", "为何选用 UPVC、研发工作与连接要点。")),
+ (("Joining steps and cement", "জোড়ার ধাপ ও সিমেন্ট", "连接步骤与胶水用量"), ("Five steps for a sound joint, and cement per joint.", "মজবুত জোড়ার পাঁচ ধাপ আর প্রতি জোড়ায় সিমেন্টের পরিমাণ।", "牢固连接的五个步骤与每个接头的胶水用量。")),
+ (("Pipe sizes: ISO 4422, BS 3505:1968", "পাইপের মাপ: ISO 4422, BS 3505:1968", "管材规格：ISO 4422、BS 3505:1968"), ("Diameters and wall thicknesses by pressure class.", "প্রেশার ক্লাস অনুযায়ী ব্যাস ও পুরুত্ব।", "按压力等级列出的外径与壁厚。")),
+ (("Pipe sizes: BS 3505:1986", "পাইপের মাপ: BS 3505:1986", "管材规格：BS 3505:1986"), ("The full inch-size table.", "ইঞ্চি মাপের পূর্ণ তালিকা।", "完整的英寸规格表。")),
+ (("Fittings: bends", "ফিটিংস: বেন্ড", "管件：弯头"), ("Plain, door and side door bends with codes.", "প্লেইন, ডোর ও সাইড ডোর বেন্ড, কোডসহ।", "普通弯头、带检查口弯头及编码。")),
+ (("Fittings: tees and Y junctions", "ফিটিংস: টি ও ওয়াই জাংশন", "管件：三通与 Y 型三通"), ("Door tees, cross tees and 45° junctions with codes.", "ডোর টি, ক্রস টি ও ৪৫° জাংশন, কোডসহ।", "带检查口三通、四通与 45° 三通及编码。")),
+ (("Northern Engineering Works", "নর্দান ইঞ্জিনিয়ারিং ওয়ার্কস", "Northern Engineering Works"), ("Pumps, tube-wells, rice hullers and castings.", "পাম্প, নলকূপ, রাইস হলার ও ঢালাই পণ্য।", "水泵、手压井、碾米机与铸件。")),
+ (("Back cover", "শেষ প্রচ্ছদ", "封底"), ("Printed contact details. See our contact page for the current ones.", "ছাপা যোগাযোগের তথ্য। বর্তমান তথ্য যোগাযোগ পাতায়।", "印刷版联系方式，最新信息请见“联系我们”。"))]
+CERTS_P = {"title": ("Certificates and awards: ISO 9001, 14001, 45001 and BSTI | PCL Plastics", "সনদ ও পুরস্কার: ISO 9001, 14001, 45001 ও বিএসটিআই | পিসিএল প্লাস্টিকস", "证书与奖项：ISO 9001、14001、45001 及 BSTI | PCL Plastics"),
+ "desc": ("Read PCL’s ISO 9001, ISO 14001 and ISO 45001 certificates, the BSTI licence for uPVC pipe, and who has tested our pipe.", "পিসিএলের ISO 9001, ISO 14001 ও ISO 45001 সনদ, ইউপিভিসি পাইপের বিএসটিআই লাইসেন্স এবং পাইপ পরীক্ষার তথ্য দেখুন।", "查看 PCL 的 ISO 9001、ISO 14001、ISO 45001 证书、UPVC 管材 BSTI 许可证以及管材检测机构。"),
+ "h1": ("Certificates and awards", "সনদ ও পুরস্কার", "证书与奖项"), "p": ("Open any document and read it in full. Nothing here is hidden behind a request form.", "যেকোনো নথি খুলে পুরোটা পড়ুন। কোনো ফরম পূরণ করতে হবে না।", "每份文件都可直接打开阅读，无需填写申请。"),
+ "iso": ("Certificates and licences", "সনদ ও লাইসেন্স", "证书与许可证"), "read": ("Read the document", "নথিটি পড়ুন", "查看文件"), "by": ("Issued by", "প্রদানকারী", "颁发机构"), "no": ("Certificate no.", "সনদ নম্বর", "证书编号"),
+ "test_h": ("Tested by engineers", "প্রকৌশলীদের পরীক্ষায়", "工程院校检测"), "aw_h": ("Awards and recognition", "পুরস্কার ও স্বীকৃতি", "奖项与荣誉"), "aw_p": ("Awards given to PCL Group are published in this section, each with its year and the body that gave it.", "পিসিএল গ্রুপ যেসব পুরস্কার পেয়েছে, সাল ও প্রদানকারী প্রতিষ্ঠানসহ তা এখানে প্রকাশ করা হয়।", "PCL 集团所获奖项均在此公布，并注明年份与颁发机构。"),
+ "aw_none": ("No awards have been published here yet.", "এখনো কোনো পুরস্কার প্রকাশ করা হয়নি।", "目前尚未公布奖项。"), "need_h": ("Need a current copy for a tender?", "টেন্ডারের জন্য হালনাগাদ কপি দরকার?", "投标需要最新副本？"), "need_p": ("The copies above show the periods printed on them. Ask us and we will tell you which certificates are current.", "ওপরের কপিগুলোতে ছাপা মেয়াদ দেখানো হয়েছে। জানতে চাইলে বলে দেব কোন সনদ এখন চালু আছে।", "以上副本所示为其印刷的有效期。欢迎垂询，我们会告知哪些证书目前有效。"),
+ "teaser_h": ("The papers behind the pipe", "পাইপের পেছনের কাগজপত্র", "管材背后的文件"), "teaser_p": ("ISO certificates and the BSTI licence, open to read.", "ISO সনদ ও বিএসটিআই লাইসেন্স, খুলে পড়ুন।", "ISO 证书与 BSTI 许可证，均可打开阅读。"), "teaser_b": ("See certificates and awards", "সনদ ও পুরস্কার দেখুন", "查看证书与奖项")}

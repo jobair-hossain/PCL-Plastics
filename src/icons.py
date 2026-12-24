@@ -34,7 +34,13 @@ _I = {
  "coat": '<path d="M4 17h17v14H4M44 13H29v22h15"/><path class="w i-saw" d="M10 17v14M15 17v14"/><path class="w" d="M34 13v5M39 13v5M34 30v5M39 30v5"/>',
  "copy": '<path d="M15 15h26v26H15z"/><path d="M33 15V7H7v26h8"/>',
  "arrow": '<path d="M8 24h31M27 12l12 12-12 12"/>', "menu": '<path d="M7 14h34M7 24h34M7 34h34"/>', "close": '<path d="M11 11l26 26M37 11L11 37"/>',
- "play": '<path d="M16 9l24 15-24 15z" fill="currentColor"/>', "sms": '<path d="M6 9h36v25H22l-9 8v-8H6z"/><path class="w i-tick" d="M15 21h2M23 21h2M31 21h2"/>',
+ "book": '<path d="M24 12C19 8 12 7 5 8v30c7-1 14 0 19 4 5-4 12-5 19-4V8c-7-1-14 0-19 4z"/><path class="w i-draw" d="M24 12v30M11 17c3 0 5 .5 8 2M11 25c3 0 5 .5 8 2M37 17c-3 0-5 .5-8 2"/>',
+"award": '<circle cx="24" cy="18" r="13"/><path d="M16 29l-4 14 12-5 12 5-4-14"/><path class="w i-draw" d="M18 18l5 5 8-9"/>',
+"sun": '<circle cx="24" cy="24" r="8"/><path class="w i-spin" d="M24 5v5M24 38v5M5 24h5M38 24h5M10.500 10.500l3.500 3.500M34 34l3.500 3.500M37.500 10.500L34 14M14 34l-3.500 3.500"/>',
+"moon": '<path d="M39 29A17 17 0 1 1 20 8a14 14 0 0 0 19 21z"/><path class="w i-bob" d="M34 9v6M31 12h6"/>',
+"plus": '<circle cx="21" cy="21" r="14"/><path d="M31 31l12 12"/><path class="w" d="M21 15v12M15 21h12"/>', "minus": '<circle cx="21" cy="21" r="14"/><path d="M31 31l12 12"/><path class="w" d="M15 21h12"/>',
+"full": '<path d="M7 17V7h10M31 7h10v10M41 31v10H31M17 41H7V31"/>', "prev": '<path d="M29 9L14 24l15 15"/>', "next": '<path d="M19 9l15 15-15 15"/>',
+"play": '<path d="M16 9l24 15-24 15z" fill="currentColor"/>', "sms": '<path d="M6 9h36v25H22l-9 8v-8H6z"/><path class="w i-tick" d="M15 21h2M23 21h2M31 21h2"/>',
 }
 def icon(name, cls=""):
     return f'<svg class="ic {cls}" viewBox="0 0 48 48" aria-hidden="true" focusable="false">{_I[name]}</svg>'

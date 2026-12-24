@@ -2,6 +2,7 @@
 SITE_URL = "https://jobair-hossain.github.io/PCL-Plastics"   # no trailing slash
 NAME = "PCL Plastics"
 EMAIL = "pclplasticsbd@yahoo.com"   # from the printed catalogue; the old site listed info@pclplastic.com, a domain owned by another company
+EMAIL2 = ""   # second address, shown below the main one and copied (cc) on enquiries; leave empty to hide it
 PHONES = [("01716-695312", "+8801716695312"), ("01711-302158", "+8801711302158")]
 MAP_URL = "https://maps.app.goo.gl/A3KVUL7hjkecg5zS7"
 MAP_DIR = "https://www.google.com/maps/dir/?api=1&destination=24.8191014%2C89.3718448"

@@ -52,3 +52,8 @@ CERTS = [("iso-9001-aqc", "ISO 9001:2015", "AQC Middle East FZE", "2020-03-16", 
          ("iso-45001", "ISO 45001:2018", "AQC Middle East FZE", "2020-03-20", "2023-03-19", "s", "20IOEU51"),
          ("iso-9001-ags", "ISO 9001:2015", "American Global Standards", "2020-02-06", "2023-02-05", "q", "AGS/B/1205001-Q"),
          ("bsti-licence", "BSTI CM licence", "Bangladesh Standards and Testing Institution", "2020-07-01", "2023-06-30", "b", "")]
+
+# Awards shown on the certificates page. Add one line per award, newest first, then rebuild. Put the photo or scan in
+# assets/img/ as cert-NAME.webp (about 1200 px) and cert-NAME-s.webp (about 480 px); use "" if there is no picture.
+# (NAME, "year", ("title in English", "Bengali", "Chinese"), ("given by, in English", "Bengali", "Chinese"))
+AWARDS = []
