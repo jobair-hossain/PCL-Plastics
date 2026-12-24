@@ -97,18 +97,14 @@ def cta(p):
 
 def home(p):
     t = p.t
-    stage = f'''<div class="stage"><svg viewBox="0 0 470 543" class="well" aria-hidden="true">
+    stage = f'''<div class="stage"><img class="pail" src="{p.a("assets/img/bucket.webp")}" width="780" height="690" alt=""><canvas class="water" aria-hidden="true"></canvas><svg viewBox="0 0 470 543" class="well" aria-hidden="true">
 <g class="lever"><image href="{p.a("assets/img/pump-lever.webp")}" width="451" height="553"/></g>
 <line class="rod" x1="196.7" y1="55" x2="211" y2="203" stroke="#1766b0" stroke-width="7" stroke-linecap="round"/>
-<path class="stream" d="M334 322V500"/><path class="stream2" d="M334 322V500"/>
-<g class="splash"><circle cx="334" cy="488" r="4"/><circle cx="334" cy="488" r="3"/><circle cx="334" cy="488" r="3.5"/><circle cx="334" cy="488" r="2.5"/><circle cx="334" cy="488" r="3"/></g>
-<image href="{p.a("assets/img/pump-body.webp")}" width="451" height="553"/>
-<g class="collar"><path d="M296 508h76v60h-76z" fill="url(#pv)"/><path d="M288 492h92v24h-92z" fill="url(#pv)"/><ellipse cx="334" cy="492" rx="46" ry="8" fill="#7d8b93"/><ellipse cx="334" cy="493" rx="38" ry="5.5" fill="#2f4552"/></g>
-<defs><linearGradient id="pv"><stop offset="0" stop-color="#87949b"/><stop offset=".3" stop-color="#e8eef0"/><stop offset=".6" stop-color="#b4bfc4"/><stop offset="1" stop-color="#74828a"/></linearGradient></defs></svg>
+<image href="{p.a("assets/img/pump-body.webp")}" width="451" height="553"/></svg>
 <button class="pumpbtn" type="button" aria-label="{t(HOME["pump_aria"])}"><span>{t(HOME["pump"])}</span></button></div>'''
     prt = "PCL uPVC PIPE&ensp;·&ensp;BDS 1496&ensp;·&ensp;BS 3505&ensp;·&ensp;ISO 4422&ensp;·&ensp;SS 213&ensp;·&ensp;SINCE 1985"
     hero = f'''<section class="hero"><div class="wrap hgrid"><div class="htext"><h2>{t(HOME["h1"])}</h2><p class="lead">{t(HOME["lead"])}</p><div class="acts">{p.btn(p.l("products/tube-wells/"), t(PMAP["tube-wells"]["name"]), "tubewell")}{p.btn(p.l("about/"), t(U["nav_about"]), "arrow", "ghost")}</div></div>{stage}</div>
-<div class="mainpipe" aria-hidden="true"><div class="print">{f"<span>{prt}</span>"*6}</div><div class="sight"><i></i></div></div></section>'''
+<div class="mainpipe" aria-hidden="true"><div class="print">{f"<span>{prt}</span>"*6}</div><div class="sight"><canvas></canvas></div></div></section>'''
     tabs = "".join(f'<button type="button" role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{"true" if i == 0 else "false"}" {"" if i == 0 else "tabindex=-1"} data-r="{k}">{icon(ic)}<span>{t(tb)}</span></button>' for i, (k, ic, tb, *_r) in enumerate(FIND))
     pans = "".join(f'''<div role="tabpanel" id="p-{k}" aria-labelledby="t-{k}"{"" if i == 0 else " hidden"}><h3>{t(h)}</h3><p>{t(tx)}</p><ul class="picks">{"".join(f'<li><a href="{p.l("products/"+s+"/")}">{p.img(PMAP[s]["imgs"][0], "", sizes="70px")}<span>{t(PMAP[s]["name"])}</span>{icon("arrow")}</a></li>' for s in sl)}</ul></div>''' for i, (k, ic, tb, h, tx, sl) in enumerate(FIND))
     find = f'''<section class="find sec"><div class="wrap"><div class="head"><h2>{t(HOME["find_h"])}</h2><p>{t(HOME["find_p"])}</p></div>
