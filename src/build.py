@@ -9,6 +9,7 @@ V = hashlib.md5(b"".join((ROOT/p).read_bytes() for p in ("assets/css/site.css", 
 e = html.escape
 BN = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 PMAP = {p["slug"]: p for p in PRODUCTS}
+BAN = {"upvc-pipes": "stack2", "upvc-fittings": "net", "filters": "filt", "threaded-fittings": "thread", "cpvc-fittings": "cream", "bathroom-holders": "bath", "tube-wells": "tubewell", "centrifugal-pumps": "pump", "agro-machinery": "liner"}
 IRON = {"tube-wells", "centrifugal-pumps", "agro-machinery"}
 from struct import unpack
 def dims(name):
@@ -28,19 +29,24 @@ class Page:
     def btn(s, href, label, ic="arrow", cls="", extra=""): return f'<a class="btn {cls}" href="{href}" {extra}><span>{label}</span><i>{icon(ic)}</i></a>'
 def url(d, path): return f"{SITE_URL}/{d}{path}"
 
+def banner(p, art, h, lead, acts="", cls=""):
+    """Fixed-size banner. One height on the home page, one on every other page (see .ban in site.css)."""
+    w, hh = dims("ban-"+art); sm = p.a(f"assets/img/ban-{art}-s.webp")
+    return f'''<section class="ban {cls}"><picture><source media="(max-width:720px)" srcset="{sm}"><img class="bimg" src="{p.a(f"assets/img/ban-{art}.webp")}" width="{w}" height="{hh}" alt="" fetchpriority="high"></picture><div class="wrap bin"><!--crumbs--><h1>{h}</h1><p>{lead}</p>{acts}</div></section>'''
+
 def shell(p, title, desc, body, og="og.jpg", crumbs=None, page=""):
     t, path = p.t, p.path
     alts = "".join(f'<link rel="alternate" hreflang="{L[4]}" href="{url(L[1], path)}">' for L in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{url("", path)}">'
     fonts = "" if p.code == "zh" else f'''<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+{"Bangla" if p.code=="bn" else "Latin"}:wdth,wght@75..125,300..800&display=swap">'''
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..800{"&family=Hind+Siliguri:wght@400;500;600;700" if p.code=="bn" else ""}&display=swap">'''
     ld = [{"@context": "https://schema.org", "@type": "Organization", "@id": SITE_URL+"/#org", "name": NAME, "url": SITE_URL+"/", "logo": SITE_URL+"/assets/img/icon-512.png", "foundingDate": "1985", "email": EMAIL, "telephone": [x[1] for x in PHONES],
-           "address": {"@type": "PostalAddress", "streetAddress": "Gondogram, Fuldighi", "addressLocality": "Bogura", "postalCode": "5800", "addressCountry": "BD"}, "parentOrganization": {"@type": "Organization", "name": "PCL Group"}}]
+           "address": {"@type": "PostalAddress", "streetAddress": "Pepsi Bandar, Fuldighi, Dhaka-Rangpur Highway", "addressLocality": "Bogura", "addressCountry": "BD"}, "hasMap": MAP_URL, "location": {"@type": "Place", "name": NAME, "geo": {"@type": "GeoCoordinates", "latitude": 24.8191014, "longitude": 89.3718448}}, "parentOrganization": {"@type": "Organization", "name": "PCL Group"}}]
     if not path: ld.append({"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE_URL+"/", "inLanguage": [L[4] for L in LANGS]})
     if crumbs: ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i+1, "name": n, "item": url(p.dir, h)} for i, (n, h) in enumerate(crumbs)]})
     nav = [("products/", "nav_products"), ("technical/", "nav_tech"), ("quality/", "nav_quality"), ("about/", "nav_about"), ("contact/", "nav_contact")]
     links = "".join(f'<a href="{p.l(h)}"{" aria-current=page" if path == h else (" class=in" if path.startswith(h) else "")}>{t(U[k])}</a>' for h, k in nav)
     langs = "".join(f'<a href="{p.up}{L[1]}{path or ("" if L[1] else ("./" if not p.up else ""))}" lang="{L[4]}" hreflang="{L[4]}" title="{L[3]}" aria-label="{L[3]}"{" aria-current=true" if L is LANGS[p.li] else ""}>{L[2]}</a>' for L in LANGS)
-    bc = "" if not crumbs else '<nav class="crumbs wrap" aria-label="Breadcrumb">' + "".join((f'<a href="{p.l(h)}">{e(n)}</a>' if i < len(crumbs)-1 else f'<span aria-current="page">{e(n)}</span>') for i, (n, h) in enumerate(crumbs)) + '</nav>'
+    bc = "" if not crumbs else '<nav class="crumbs" aria-label="Breadcrumb">' + "".join((f'<a href="{p.l(h)}">{e(n)}</a>' if i < len(crumbs)-1 else f'<span aria-current="page">{e(n)}</span>') for i, (n, h) in enumerate(crumbs)) + '</nav>'
     ph = PHONES[0]
     return f'''<!DOCTYPE html>
 <html lang="{p.tag}">
@@ -49,7 +55,7 @@ def shell(p, title, desc, body, og="og.jpg", crumbs=None, page=""):
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url(p.dir, path)}">{alts}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url(p.dir, path)}"><meta property="og:image" content="{SITE_URL}/assets/img/{og}"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b5aa5"><link rel="icon" type="image/png" href="{p.a("assets/img/favicon.png")}"><link rel="apple-touch-icon" href="{p.a("assets/img/apple-touch-icon.png")}">
+<meta name="theme-color" content="#15181b"><link rel="icon" type="image/png" href="{p.a("assets/img/favicon.png")}"><link rel="apple-touch-icon" href="{p.a("assets/img/apple-touch-icon.png")}">
 {fonts}
 <link rel="stylesheet" href="{p.a("assets/css/site.css")}?v={V}"><script src="{p.a("assets/js/site.js")}?v={V}" defer></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -63,12 +69,12 @@ def shell(p, title, desc, body, og="og.jpg", crumbs=None, page=""):
 <a class="tel" href="tel:{ph[1]}">{icon("phone")}<span>{ph[0]}</span></a>
 <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="{t(U["menu"])}">{icon("menu", "m")}{icon("close", "x")}</button>
 </div><div class="gauge" aria-hidden="true"><i></i></div></header>
-<main id="main">{bc}{body}</main>
+<main id="main">{body.replace("<!--crumbs-->", bc, 1)}</main>
 <footer class="foot"><div class="wrap fgrid">
 <div class="fb"><a class="brand" href="{p.l("")}">{p.img("logo", "")}<b>PCL Plastics</b></a><p>{t(U["foot"])}</p><p class="seal">{t(U["seal"])}</p></div>
 <nav aria-label="{t(U["nav_products"])}"><h2>{t(U["nav_products"])}</h2>{"".join(f'<a href="{p.l("products/"+x["slug"]+"/")}">{t(x["name"])}</a>' for x in PRODUCTS)}</nav>
 <nav aria-label="{t(U["menu"])}"><h2>{NAME}</h2>{links}<a href="{p.a(CATALOGUE)}" download>{t(U["catalogue"])}</a></nav>
-<address><h2>{t(U["nav_contact"])}</h2><p>{t(U["address"])}</p>{"".join(f'<a href="tel:{b}">{a}</a>' for a, b in PHONES)}<a href="mailto:{EMAIL}">{EMAIL}</a></address>
+<address><h2>{t(U["nav_contact"])}</h2><a href="{MAP_URL}" target="_blank" rel="noopener">{t(U["address"])}</a>{"".join(f'<a href="tel:{b}">{a}</a>' for a, b in PHONES)}<a href="mailto:{EMAIL}">{EMAIL}</a></address>
 </div><div class="wrap legal">© {p.n(TODAY[:4])} {NAME}. {t(U["rights"])}</div></footer>
 <div class="dock"><a href="tel:{ph[1]}">{icon("phone")}{t(U["call"])}</a><a class="r" href="{p.l("contact/")}">{icon("mail")}{t(U["ask"])}</a></div>
 </body></html>'''
@@ -77,7 +83,7 @@ def ptile(p, x, cls="", h="h3"):
     k = "iron" if x["slug"] in IRON else "plastic"
     return f'''<a class="tile {x["fit"]} {cls}" data-k="{k}" href="{p.l("products/"+x["slug"]+"/")}"><figure>{p.img(x["imgs"][0], "")}</figure><div>{icon(x["icon"])}<{h}>{p.t(x["name"])}</{h}><p>{p.t(x["short"])}</p></div></a>'''
 def cta(p):
-    t = p.t; return f'''<section class="cta"><div class="wrap"><div><h2>{t(HOME["cta_h"])}</h2><p>{t(HOME["cta_p"])}</p></div><div class="acts">{p.btn(p.l("contact/"), t(U["ask"]), cls="red")}{p.btn("tel:"+PHONES[0][1], PHONES[0][0], "phone", "ghost")}</div></div></section>'''
+    t = p.t; return f'''<section class="cta">{p.img("ban-line", "", "cimg")}<div class="wrap"><div><h2>{t(HOME["cta_h"])}</h2><p>{t(HOME["cta_p"])}</p></div><div class="acts">{p.btn(p.l("contact/"), t(U["ask"]), cls="red")}{p.btn("tel:"+PHONES[0][1], PHONES[0][0], "phone", "clear")}</div></div></section>'''
 
 def home(p):
     t = p.t
@@ -91,27 +97,27 @@ def home(p):
 <defs><linearGradient id="pv"><stop offset="0" stop-color="#87949b"/><stop offset=".3" stop-color="#e8eef0"/><stop offset=".6" stop-color="#b4bfc4"/><stop offset="1" stop-color="#74828a"/></linearGradient></defs></svg>
 <button class="pumpbtn" type="button" aria-label="{t(HOME["pump_aria"])}"><span>{t(HOME["pump"])}</span></button></div>'''
     prt = "PCL uPVC PIPE&ensp;·&ensp;BDS 1496&ensp;·&ensp;BS 3505&ensp;·&ensp;ISO 4422&ensp;·&ensp;SS 213&ensp;·&ensp;SINCE 1985"
-    hero = f'''<section class="hero"><div class="wrap hgrid"><div class="htext"><h1>{t(HOME["h1"])}</h1><p class="lead">{t(HOME["lead"])}</p><div class="acts">{p.btn(p.l("products/"), t(U["see_products"]))}{p.btn(p.l("contact/"), t(U["ask"]), "mail", "red")}</div></div>{stage}</div>
+    hero = f'''<section class="hero"><div class="wrap hgrid"><div class="htext"><h2>{t(HOME["h1"])}</h2><p class="lead">{t(HOME["lead"])}</p><div class="acts">{p.btn(p.l("products/tube-wells/"), t(PMAP["tube-wells"]["name"]), "tubewell")}{p.btn(p.l("about/"), t(U["nav_about"]), "arrow", "ghost")}</div></div>{stage}</div>
 <div class="mainpipe" aria-hidden="true"><div class="print"><span>{prt}</span><span>{prt}</span><span>{prt}</span></div><div class="sight"><i></i></div></div></section>'''
     tabs = "".join(f'<button type="button" role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{"true" if i == 0 else "false"}" {"" if i == 0 else "tabindex=-1"} data-r="{k}">{icon(ic)}<span>{t(tb)}</span></button>' for i, (k, ic, tb, *_r) in enumerate(FIND))
     pans = "".join(f'''<div role="tabpanel" id="p-{k}" aria-labelledby="t-{k}"{"" if i == 0 else " hidden"}><h3>{t(h)}</h3><p>{t(tx)}</p><ul class="picks">{"".join(f'<li><a href="{p.l("products/"+s+"/")}">{p.img(PMAP[s]["imgs"][0], "")}<span>{t(PMAP[s]["name"])}</span>{icon("arrow")}</a></li>' for s in sl)}</ul></div>''' for i, (k, ic, tb, h, tx, sl) in enumerate(FIND))
     find = f'''<section class="find sec"><div class="wrap"><div class="head"><h2>{t(HOME["find_h"])}</h2><p>{t(HOME["find_p"])}</p></div>
 <div class="finder" data-on="supply"><div class="ftabs" role="tablist" aria-label="{t(HOME["find_h"])}">{tabs}</div><div class="fview">{scene().replace('aria-label=""', f'aria-label="{t(HOME["find_h"])}"')}</div><div class="fpan">{pans}</div></div></div></section>'''
     prods = f'''<section class="sec prods"><div class="wrap"><div class="head"><h2>{t(HOME["prod_h"])}</h2><p>{t(PL["p"])}</p></div><div class="rack">{"".join(ptile(p, x, "big" if i == 0 else "") for i, x in enumerate(PRODUCTS))}</div></div></section>'''
-    steps = "".join(f'<li><video muted loop playsinline preload="none" poster="{p.a(f"assets/img/v-{v}.webp")}" data-src="{p.a(f"assets/video/{v}.mp4")}" width="640" height="352" aria-hidden="true" tabindex="-1"></video><h3>{t(h)}</h3><p>{t(tx)}</p></li>' for v, h, tx in PROCESS)
+    steps = "".join(f'<li><video muted loop playsinline preload="none" poster="{p.a(f"assets/img/v-{v}.webp")}" data-src="{p.a(f"assets/video/{v}.mp4")}" width="640" height="352" aria-hidden="true" tabindex="-1"></video><div><h3>{t(h)}</h3><p>{t(tx)}</p></div></li>' for v, h, tx in PROCESS)
     film = f'''<section class="sec film"><div class="wrap"><div class="head"><h2>{t(HOME["film_h"])}</h2><p>{t(HOME["film_p"])}</p></div>
 <ol class="line">{steps}</ol><div class="reel"><video id="film" controls playsinline preload="none" poster="{p.a("assets/img/factory-floor.webp")}" width="640" height="352"><source src="{p.a("assets/video/pcl-factory.mp4")}" type="video/mp4"></video><button type="button" class="playbtn">{icon("play")}<span><b>{t(HOME["film_play"])}</b>{t(HOME["film_len"])}</span></button></div></div></section>'''
     why = f'''<section class="sec why"><div class="wrap wgrid"><h2>{t(HOME["why_h"])}</h2><ul>{"".join(f"<li>{icon(ic)}<div><h3>{t(h)}</h3><p>{t(tx)}</p></div></li>" for ic, h, tx in WHY)}</ul></div></section>'''
     q = f'''<section class="sec qual"><div class="wrap qgrid"><div><h2>{t(HOME["q_h"])}</h2><p>{t(HOME["q_p"])}</p>{p.btn(p.l("quality/"), t(HOME["q_link"]), "shield")}</div><div class="tool-teaser"><a href="{p.l("technical/")}">{ring_svg()}<div><h3>{t(HOME["tool_h"])}</h3><p>{t(HOME["tool_p"])}</p><span class="lnk">{t(HOME["tool_link"])}{icon("arrow")}</span></div></a></div></div></section>'''
-    return shell(p, HOME["title"][p.li], HOME["desc"][p.li], hero+find+prods+film+why+q+cta(p), page="home")
+    return shell(p, HOME["title"][p.li], HOME["desc"][p.li], banner(p, "stack", t(HOME["ban_h"]), t(HOME["ban_p"]), f'<div class="acts">{p.btn(p.l("products/"), t(U["see_products"]), cls="red")}{p.btn(p.l("contact/"), t(U["ask"]), "mail", "clear")}</div>', "home")+hero+find+prods+film+why+q+cta(p), page="home")
 
 def ring_svg(cls="ring"):
-    return f'<svg class="{cls}" viewBox="0 0 240 240" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfd8dc"/><stop offset=".5" stop-color="#9ba9b1"/><stop offset="1" stop-color="#73828b"/></linearGradient><clipPath id="rc"><circle class="r-in" cx="120" cy="120" r="82"/></clipPath></defs><circle class="r-out" cx="120" cy="120" r="100" fill="url(#rg)"/><circle class="r-in" cx="120" cy="120" r="82" fill="#e9f5fb"/><g clip-path="url(#rc)"><path class="r-wave" d="M-120 130q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0V260H-120z" fill="#38a9e6"/><path class="r-wave b" d="M-120 138q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0V260H-120z" fill="#0c78bf" opacity=".55"/></g></svg>'
+    return f'<svg class="{cls}" viewBox="0 0 240 240" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d5d8da"/><stop offset=".5" stop-color="#a0a5a9"/><stop offset="1" stop-color="#797f83"/></linearGradient><clipPath id="rc"><circle class="r-in" cx="120" cy="120" r="82"/></clipPath></defs><circle class="r-out" cx="120" cy="120" r="100" fill="url(#rg)"/><circle class="r-in" cx="120" cy="120" r="82" fill="#f3f4f5"/><g clip-path="url(#rc)"><path class="r-wave" d="M-120 130q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0V260H-120z" fill="#38a9e6"/><path class="r-wave b" d="M-120 138q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0V260H-120z" fill="#0c78bf" opacity=".55"/></g></svg>'
 
 def products(p):
     t = p.t
     f = "".join(f'<button type="button" data-f="{k}" aria-pressed="{"true" if k == "all" else "false"}">{t(PL[k])}</button>' for k in ("all", "plastic", "iron"))
-    body = f'''<section class="phead wrap"><h1>{t(PL["h1"])}</h1><p class="lead">{t(PL["p"])}</p></section><section class="wrap sec0"><div class="seg" role="group" aria-label="{t(PL["filter_l"])}">{f}</div><div class="rack flat">{"".join(ptile(p, x, h="h2") for x in PRODUCTS)}</div></section>{cta(p)}'''
+    body = f'''{banner(p, "upright", t(PL["h1"]), t(PL["p"]))}<section class="wrap sec0"><div class="seg" role="group" aria-label="{t(PL["filter_l"])}">{f}</div><div class="rack flat">{"".join(ptile(p, x, h="h2") for x in PRODUCTS)}</div></section>{cta(p)}'''
     return shell(p, PL["title"][p.li], PL["desc"][p.li], body, crumbs=[(U["home"][p.li], ""), (PL["h1"][p.li], "products/")], page="products")
 
 def product(p, x):
@@ -125,8 +131,8 @@ def product(p, x):
         pn = "".join(f'''<div role="tabpanel" id="fp-{k}" aria-labelledby="f-{k}"{"" if j == 0 else " hidden"}>{p.img("fit-"+k, t(n))}<div><h3>{t(n)}</h3><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">{t(PL["code"])}</th><th scope="col">{t(PL["size"])}</th>{"".join(f"<th scope=col>{h}</th>" for h in hd)}</tr></thead><tbody>{"".join("<tr><th scope=row>"+r[0]+"</th>"+"".join(f"<td>{e(str(c))}</td>" for c in r[1:])+"</tr>" for r in rows)}</tbody></table></div></div></div>''' for j, (k, n, hd, rows) in enumerate(D.FITTINGS))
         extra = f'<section class="wrap sec"><div class="head"><h2>{t(PL["fit_h"])}</h2><p>{t(PL["fit_p"])}</p></div><div class="fits"><div class="fitabs" role="tablist" aria-label="{t(PL["fit_h"])}">{tb}</div>{pn}</div></section>'
     oth = [PRODUCTS[(i+k) % len(PRODUCTS)] for k in (1, 2, 3)]
-    body = f'''<section class="wrap pdet"><div class="gal {x["fit"]}"><figure>{p.img(x["imgs"][0], e(nm), lazy=False)}</figure><div class="thumbs">{th}</div></div>
-<div class="ptext"><h1>{icon(x["icon"])}{e(nm)}</h1><p class="lead">{t(x["lead"])}</p><div class="acts">{p.btn(p.l("contact/")+"?product="+x["slug"], t(PL["ask_this"]), "mail", "red")}{p.btn("tel:"+PHONES[0][1], PHONES[0][0], "phone", "ghost")}</div><div class="two"><div><h2>{t(PL["uses"])}</h2>{ul("uses")}</div><div><h2>{t(PL["notes"])}</h2>{ul("notes")}</div></div></div></section>{extra}
+    body = f'''{banner(p, BAN[x["slug"]], e(nm), t(x["short"]))}<section class="wrap pdet"><div class="gal {x["fit"]}"><figure>{p.img(x["imgs"][0], e(nm), lazy=False)}</figure><div class="thumbs">{th}</div></div>
+<div class="ptext"><div class="pic">{icon(x["icon"])}</div><p class="lead">{t(x["lead"])}</p><div class="acts">{p.btn(p.l("contact/")+"?product="+x["slug"], t(PL["ask_this"]), "mail", "red")}{p.btn("tel:"+PHONES[0][1], PHONES[0][0], "phone", "ghost")}</div><div class="two"><div><h2>{t(PL["uses"])}</h2>{ul("uses")}</div><div><h2>{t(PL["notes"])}</h2>{ul("notes")}</div></div></div></section>{extra}
 <section class="wrap sec"><h2>{t(PL["other"])}</h2><div class="rack flat three">{"".join(ptile(p, o) for o in oth)}</div></section>{cta(p)}'''
     ttl = f'{nm} | {"PCL Plastics" if p.code != "bn" else "পিসিএল প্লাস্টিকস"}{"，" if p.code == "zh" else ", "}{("Bangladesh", "বাংলাদেশ", "孟加拉国")[p.li]}'
     return shell(p, ttl, x["short"][p.li]+(" " if p.code != "zh" else "")+x["lead"][p.li].split("। " if p.code == "bn" else (". " if p.code == "en" else "。"))[0].rstrip(".।。")+(".", "।", "。")[p.li], body, crumbs=[(U["home"][p.li], ""), (PL["h1"][p.li], "products/"), (nm, f"products/{x['slug']}/")], page="product")
@@ -147,12 +153,12 @@ def technical(p):
     t = p.t; dash = '<td class="no">–</td>'
     iso = "".join(f"<tr><th scope=row>{r[0]}</th>" + "".join(dash if w is None else f"<td>{w:.1f}</td>" for w in r[1:]) + "</tr>" for r in D.ISO)
     bs = "".join(f"<tr><th scope=row>{frac(r[0])}</th><td>{r[1]:.1f}–{r[2]:.1f}</td>" + "".join(dash if w is None else f"<td>{w[0]:.1f}–{w[1]:.1f}</td>" for w in r[3:]) + "</tr>" for r in D.BS)
-    st = "".join(f'<li>{icon(ic)}<h3>{t(h)}</h3><p>{t(x)}</p></li>' for ic, h, x in STEPS)
+    st = "".join(f'<li><div class="sp">{icon(ic)}<b>{p.n(j+1)}</b></div><div class="st"><h3>{t(h)}</h3><p>{t(x)}</p></div></li>' for j, (ic, h, x) in enumerate(STEPS))
     w = TECH["wait"]; wait = "".join(f"<li><b>{t(w[i])}</b>{t(w[i+1])}</li>" for i in (0, 2, 4))
     opts = "".join(f'<option value="{g}"{" selected" if a == "4" else ""}>{frac(a)}″ ({m} mm)</option>' for a, m, g in D.CEMENT)
     faq = "".join(f"<details><summary>{t(q)}</summary><p>{t(a)}</p></details>" for q, a in FAQ)
-    body = f'''<section class="phead wrap"><h1>{t(TECH["h1"])}</h1><p class="lead">{t(TECH["p"])}</p></section>
-<section class="wrap">{pipetool(p)}</section>
+    body = f'''{banner(p, "rings", t(TECH["h1"]), t(TECH["p"]))}
+<section class="wrap first">{pipetool(p)}</section>
 <section class="sec wrap" id="joining"><div class="head"><h2>{t(TECH["join_h"])}</h2><p>{t(TECH["join_p"])}</p></div><ol class="steps">{st}</ol>
 <div class="cure"><ol>{wait}</ol><button type="button" class="btn timer" data-hold="{t(TECH["timer_hold"])}" data-done="{t(TECH["timer_done"])}"><span aria-live="polite">{t(TECH["timer"])}</span><i>{icon("clock")}</i></button></div></section>
 <section class="cem"><div class="wrap"><div><h2>{t(TECH["cem_h"])}</h2><p>{t(TECH["cem_p"])}</p></div><form class="cemf" onsubmit="return false"><label>{t(TECH["size"])}<select>{opts}</select></label><label>{t(TECH["joints"])}<input type="number" inputmode="numeric" min="1" max="10000" value="10"></label><p class="res" aria-live="polite">{t(TECH["need"])} <b><output></output> {t(TECH["gram"])}</b><small><span></span> {t(TECH["gram"])} {t(TECH["perj"])}</small></p></form></div></section>
@@ -166,25 +172,37 @@ def mon(p, iso):
     if p.code == "zh": return f"{y}年{int(m)}月{int(d)}日"
     if p.code == "bn": return p.n(int(d))+" "+"জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই আগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".split()[int(m)-1]+" "+p.n(y)
     return f'{int(d)} {"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[int(m)-1]} {y}'
+def markpanel(p, i, m):
+    k, _, h, x = m; t = p.t
+    more = f'<a class="lnk" href="{p.l("technical/")}#tables">{t(PL["size_link"])}{icon("arrow")}</a>' if k == "wall" else ""
+    return f'<div role="tabpanel" id="mp-{k}" aria-labelledby="m-{k}"{"" if i == 0 else " hidden"}><h3>{t(h)}</h3><p>{t(x)}</p>{more}</div>'
 def quality(p):
     t = p.t
     std = "".join(f"<li><b>{a}</b><span>{t(b)}</span></li>" for a, b in STDS)
     c = "".join(f'''<li><a href="{p.a(f"assets/img/cert-{f}.webp")}" data-zoom>{p.img(f"cert-{f}-s", "")}<div><h3>{(ti if k != "b" else ("BSTI CM licence", "বিএসটিআই সিএম লাইসেন্স", "BSTI CM 许可证")[p.li])}</h3><p>{t(CERTK[k])}</p><p class="by">{by if k != "b" else ("Bangladesh Standards and Testing Institution", "বাংলাদেশ স্ট্যান্ডার্ডস অ্যান্ড টেস্টিং ইনস্টিটিউশন", "孟加拉国标准与检测局")[p.li]}{f"<br>{no}" if no else ""}</p><p class="per">{t(QUAL["period"])}: {mon(p, a)} – {mon(p, b)}</p></div></a></li>''' for f, ti, by, a, b, k, no in D.CERTS)
-    body = f'''<section class="phead wrap"><h1>{t(QUAL["h1"])}</h1><p class="lead">{t(QUAL["p"])}</p></section>
-<section class="wrap"><div class="stds"><h2>{t(QUAL["std_h"])}</h2><ul>{std}</ul></div><div class="tests"><div>{icon("flask")}<h2>{t(QUAL["test_h"])}</h2><p>{t(QUAL["test_p"])}</p></div><div>{icon("ruler")}<h2>{t(QUAL["rd_h"])}</h2><p>{t(QUAL["rd_p"])}</p></div></div></section>
-<section class="sec wrap"><div class="head"><h2>{t(QUAL["cert_h"])}</h2><p>{t(QUAL["cert_p"])}</p></div><ul class="certs">{c}</ul></section><dialog class="zoom"><button type="button" aria-label="{t(U["close"])}">{icon("close")}</button><img alt="" src="data:,"></dialog>{cta(p)}'''
+    seal = p.a("assets/img/seal.webp")
+    mk = "".join(f'<button type="button" role="tab" id="m-{k}" aria-controls="mp-{k}" aria-selected="{"true" if i == 0 else "false"}" {"" if i == 0 else "tabindex=-1"} class="mk-{k}" {f"aria-label={chr(34)}{t(h)}{chr(34)}" if not tx else ""}>{f"<img src={chr(34)}{seal}{chr(34)} width=64 height=64 alt={chr(34)}{chr(34)}>" if not tx else tx}</button>' for i, (k, tx, h, _) in enumerate(MARKS))
+    mp = "".join(markpanel(p, i, m) for i, m in enumerate(MARKS))
+    un = "".join(f"<li><b>{a}</b><span>{t(b)}</span></li>" for a, b in UNIS)
+    td = "".join(f"<li>{icon(ic)}<div><h3>{t(h)}</h3><p>{t(x)}</p></div></li>" for ic, h, x in TENDER)
+    body = f'''{banner(p, "mark", t(QUAL["h1"]), t(QUAL["p"]))}
+<section class="sec wrap first"><div class="head"><h2>{t(QUAL["read_h"])}</h2><p>{t(QUAL["read_p"])}</p></div><div class="reader"><div class="rpipe"><div role="tablist" aria-label="{t(QUAL["read_h"])}">{mk}</div></div><div class="rout">{mp}<p class="rn">{t(QUAL["read_n"])}</p></div></div></section>
+<section class="stdsec"><div class="wrap"><div class="head"><h2>{t(QUAL["std_h"])}</h2><p>{t(QUAL["std_p"])}</p></div><ul class="stds">{std}</ul></div></section>
+<section class="sec wrap tests"><div class="box lab"><div class="bh">{icon("flask")}<h2>{t(QUAL["test_h"])}</h2></div><p>{t(QUAL["test_p"])}</p><ul>{un}</ul></div><div class="box"><div class="bh">{icon("ruler")}<h2>{t(QUAL["rd_h"])}</h2></div><p>{t(QUAL["rd_p"])}</p>{p.img("v-extrusion", "")}</div></section>
+<section class="certsec"><div class="wrap"><div class="head"><h2>{t(QUAL["cert_h"])}</h2><p>{t(QUAL["cert_p"])}</p></div><ul class="certs">{c}</ul></div></section>
+<section class="sec wrap"><div class="tender"><div><h2>{t(QUAL["tender_h"])}</h2><p>{t(QUAL["tender_p"])}</p>{p.btn(p.l("contact/"), t(U["ask"]), "mail", "red")}</div><ul>{td}</ul></div></section><dialog class="zoom"><button type="button" aria-label="{t(U["close"])}">{icon("close")}</button><img alt="" src="data:,"></dialog>{cta(p)}'''
     return shell(p, QUAL["title"][p.li], QUAL["desc"][p.li], body, crumbs=[(U["home"][p.li], ""), (U["nav_quality"][p.li], "quality/")], page="quality")
 def about(p):
     t = p.t
     tl = "".join(f"<li><b>{p.n(y)}</b><h3>{t(h)}</h3><p>{t(x)}</p></li>" for y, h, x in TIME)
-    body = f'''<section class="wrap abt"><div><h1>{t(ABOUT["h1"])}</h1><p class="lead">{t(ABOUT["p"])}</p></div><figure>{p.img("factory-floor", "", lazy=False)}</figure></section>
+    body = f'''{banner(p, "tunnel", t(ABOUT["h1"]), t(ABOUT["ban_p"]))}<section class="wrap abt"><div><h2>{t(HOME["film_h"])}</h2><p class="lead">{t(ABOUT["p"])}</p></div><figure>{p.img("factory-floor", "", lazy=False)}</figure></section>
 <section class="tl"><div class="wrap"><h2>{t(ABOUT["time_h"])}</h2><ol>{tl}</ol></div></section>
 <section class="sec wrap duo"><figure>{p.img("tube-wells-range", t(PMAP["tube-wells"]["name"]))}</figure><div><h2>{t(ABOUT["new_h"])}</h2><p>{t(ABOUT["new_p"])}</p>{p.btn(p.l("products/tube-wells/"), t(PMAP["tube-wells"]["name"]), "tubewell")}</div></section>
 <section class="wrap duo rev"><figure>{p.img("v-cutting", "")}</figure><div><h2>{t(ABOUT["sp_h"])}</h2><p>{t(ABOUT["sp_p"])}</p>{p.btn(p.l("technical/"), t(HOME["tool_link"]), "ruler")}</div></section>{cta(p)}'''
     return shell(p, ABOUT["title"][p.li], ABOUT["desc"][p.li], body, crumbs=[(U["home"][p.li], ""), (U["nav_about"][p.li], "about/")], page="about")
 def contact(p):
     t = p.t; o = "".join(f'<option value="{x["slug"]}">{t(x["name"])}</option>' for x in PRODUCTS); opt = f' <small>({t(CON["opt"])})</small>'
-    body = f'''<section class="wrap con"><div class="cinfo"><h1>{t(CON["h1"])}</h1><p class="lead">{t(CON["p"])}</p><ul class="ways">
+    body = f'''{banner(p, "net2", t(CON["h1"]), t(CON["p"]))}<section class="wrap con"><div class="cinfo"><ul class="ways">
 {"".join(f'<li><a href="tel:{b}">{icon("phone")}<span><small>{t(U["phone_l"])}</small><b>{a}</b></span></a></li>' for a, b in PHONES)}
 <li><a href="mailto:{EMAIL}">{icon("mail")}<span><small>{t(U["email_l"])}</small><b>{EMAIL}</b></span></a></li>
 <li><a href="{MAP_URL}" target="_blank" rel="noopener">{icon("pin")}<span><small>{t(U["address_l"])}</small><b>{t(U["address"])}</b><em>{t(CON["map"])}</em></span></a></li></ul></div>
@@ -192,7 +210,8 @@ def contact(p):
 <label>{t(CON["name"])}<input name="name" autocomplete="name" required></label><label>{t(CON["phone"])}<input name="phone" type="tel" autocomplete="tel" required></label>
 <label>{t(CON["prod"])}<select name="product"><option value="">{t(CON["choose"])}</option>{o}</select></label><label>{t(CON["qty"])}<input name="qty" placeholder="{t(CON["qty_ph"])}"></label>
 <label class="full">{t(CON["msg"])}{opt}<textarea name="msg" rows="4"></textarea></label>
-<div class="acts full"><button class="btn red" type="submit" data-act="mail"><span>{t(CON["send"])}</span><i>{icon("mail")}</i></button><button class="btn ghost sms" type="button" data-act="sms"><span>{t(CON["sms"])}</span><i>{icon("sms")}</i></button><button class="btn ghost" type="button" data-act="copy"><span>{t(CON["copy"])}</span><i>{icon("copy")}</i></button></div><p class="status full" role="status"></p><p class="note full">{t(CON["note"])}</p></form></section>'''
+<div class="acts full"><button class="btn red" type="submit" data-act="mail"><span>{t(CON["send"])}</span><i>{icon("mail")}</i></button><button class="btn ghost sms" type="button" data-act="sms"><span>{t(CON["sms"])}</span><i>{icon("sms")}</i></button><button class="btn ghost" type="button" data-act="copy"><span>{t(CON["copy"])}</span><i>{icon("copy")}</i></button></div><p class="status full" role="status"></p><p class="note full">{t(CON["note"])}</p></form></section>
+<section class="wrap mapsec" id="map"><div class="mapbox"><div class="mapinfo">{icon("pin")}<h2>{t(CON["map_h"])}</h2><p><b>{NAME}</b><br>{t(U["address"])}</p><div class="acts">{p.btn(MAP_DIR, t(CON["dir"]), "pin", "red", 'target="_blank" rel="noopener"')}<a class="lnk" href="{MAP_URL}" target="_blank" rel="noopener">{t(CON["map"])}{icon("arrow")}</a></div></div><iframe src="{e(MAP_EMBED.format(lang=("en", "bn", "zh-CN")[p.li], region=("us", "bd", "cn")[p.li]))}" title="{t(CON["map_t"])}" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></section>'''
     return shell(p, CON["title"][p.li], CON["desc"][p.li], body, crumbs=[(U["home"][p.li], ""), (U["nav_contact"][p.li], "contact/")], page="contact")
 
 def main():

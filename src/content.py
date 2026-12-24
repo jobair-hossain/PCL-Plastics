@@ -6,13 +6,15 @@ U = {
  "home": ("Home", "হোম", "首页"), "menu": ("Menu", "মেনু", "菜单"), "close": ("Close", "বন্ধ করুন", "关闭"), "language": ("Language", "ভাষা", "语言"),
  "call": ("Call", "কল করুন", "致电"), "call_us": ("Call us", "কল করুন", "致电我们"), "ask": ("Ask for a price", "দাম জানতে চান", "询价"), "see_products": ("See all products", "সব পণ্য দেখুন", "查看全部产品"),
  "catalogue": ("Download catalogue", "ক্যাটালগ ডাউনলোড", "下载产品目录"), "catalogue_meta": ("PDF, 4.3 MB, English", "পিডিএফ, ৪.৩ এমবি, ইংরেজি", "PDF，4.3 MB，英文"),
- "address": ("Gondogram, Fuldighi, Bogura 5800, Bangladesh", "গণ্ডগ্রাম, ফুলদিঘী, বগুড়া ৫৮০০, বাংলাদেশ", "孟加拉国博格拉（Bogura）5800，Fuldighi，Gondogram"),
+ "address": ("Pepsi Bandar, Fuldighi, Dhaka–Rangpur Highway, Bogura, Bangladesh", "পেপসি বন্দর, ফুলদীঘি, ঢাকা-রংপুর হাইওয়ে, বগুড়া, বাংলাদেশ", "孟加拉国博格拉（Bogura），达卡—朗布尔公路，Fuldighi，Pepsi Bandar（পেপসি বন্দর）"),
  "address_l": ("Factory and head office", "কারখানা ও প্রধান কার্যালয়", "工厂及总部"), "phone_l": ("Phone", "ফোন", "电话"), "email_l": ("Email", "ইমেইল", "电子邮箱"),
  "foot": ("uPVC pipes, filters and fittings, cast-iron tube-wells, pumps and farm machinery. Made in Bogura since 1985.", "ইউপিভিসি পাইপ, ফিল্টার ও ফিটিংস, ঢালাই লোহার নলকূপ, পাম্প ও কৃষি যন্ত্রপাতি। ১৯৮৫ সাল থেকে বগুড়ায় তৈরি।", "UPVC 管材、滤水管与管件，铸铁手压井、水泵及农业机械。自 1985 年起在博格拉制造。"),
  "seal": ("“This seal assures you of trust.”", "“এই সিলমোহর দেয় আপনাকে বিশ্বস্ততার নিশ্চয়তা”", "“此印章，是您信赖的保证。”"), "rights": ("All rights reserved.", "সর্বস্বত্ব সংরক্ষিত।", "保留所有权利。"),
  "more": ("Details", "বিস্তারিত", "详情"),
 }
 HOME = {
+ "ban_h": ("Pipes, fittings and pumps for all of Bangladesh", "সারা বাংলাদেশের জন্য পাইপ, ফিটিংস ও পাম্প", "管材、管件与水泵，服务孟加拉国全境"),
+ "ban_p": ("uPVC pipe from our own automatic plant, and cast iron from our own foundry. Made in Bogura since 1985.", "নিজস্ব স্বয়ংক্রিয় কারখানার ইউপিভিসি পাইপ আর নিজস্ব ফাউন্ড্রির ঢালাই পণ্য। ১৯৮৫ সাল থেকে বগুড়ায় তৈরি।", "自有自动化工厂生产 UPVC 管材，自有铸造厂生产铸铁产品。自 1985 年起在博格拉制造。"),
  "title": ("PCL Plastics | uPVC pipes, fittings, tube-wells and pumps, Bangladesh", "পিসিএল প্লাস্টিকস | ইউপিভিসি পাইপ, ফিটিংস, নলকূপ ও পাম্প, বগুড়া", "PCL Plastics | 孟加拉国 UPVC 管材、管件、手压井与水泵制造商"),
  "desc": ("Bangladeshi maker of uPVC pipes, filters and fittings, tube-wells, centrifugal pumps and farm machinery. A trusted brand nationwide since 1985. Based in Bogura.", "ইউপিভিসি পাইপ, ফিল্টার, ফিটিংস, নলকূপ, সেন্ট্রিফিউগাল পাম্প ও কৃষি যন্ত্রপাতির বাংলাদেশি নির্মাতা। ১৯৮৫ সাল থেকে সারা দেশে বিশ্বস্ত নাম।", "孟加拉国 UPVC 管材、滤水管、管件、手压井、离心泵及农业机械制造商，自 1985 年起畅销全国，总部位于博格拉。"),
  "h1": ("Moving Bangladesh’s water since 1985", "১৯৮৫ থেকে বাংলার পানির পথে", "1985 年起，输水润泽孟加拉"),
@@ -128,7 +130,7 @@ TECH = {
 STEPS = [("saw", ("Cut square", "সোজা করে কাটুন", "平直切割"), ("Cut the pipe squarely and remove all burrs.", "পাইপ সোজা করে কেটে কিনারার আঁশ পরিষ্কার করুন।", "将管材切平，去除全部毛刺。")),
  ("cloth", ("Clean both parts", "দুই অংশ পরিষ্কার করুন", "清洁两端"), ("Make both surfaces free from water, grease and dirt.", "দুই পৃষ্ঠ থেকে পানি, তেল ও ময়লা মুছে ফেলুন।", "确保两个粘接面无水、无油、无尘。")),
  ("brush", ("Use a dry brush", "শুকনা ব্রাশ নিন", "使用干刷"), ("Apply the solvent cement with a dry, clean brush.", "শুকনা ও পরিষ্কার ব্রাশে সলভেন্ট সিমেন্ট নিন।", "用干燥清洁的刷子蘸取溶剂胶。")),
- ("copy", ("Coat both surfaces", "দুই পৃষ্ঠেই লাগান", "两面涂胶"), ("Brush cement onto the pipe end and inside the socket.", "পাইপের প্রান্তে ও সকেটের ভেতরে সিমেন্ট লাগান।", "管端外壁与承口内壁均需涂胶。")),
+ ("coat", ("Coat both surfaces", "দুই পৃষ্ঠেই লাগান", "两面涂胶"), ("Brush cement onto the pipe end and inside the socket.", "পাইপের প্রান্তে ও সকেটের ভেতরে সিমেন্ট লাগান।", "管端外壁与承口内壁均需涂胶。")),
  ("join", ("Push and hold", "ঢুকিয়ে ধরে রাখুন", "插入并按住"), ("Hold the joint for 30 seconds. Leave it 2 hours, then test it after 24 hours.", "জোড়া ৩০ সেকেন্ড ধরে রাখুন। ২ ঘণ্টা রেখে দিন, ২৪ ঘণ্টা পর পরীক্ষা করুন।", "按住 30 秒，静置 2 小时，24 小时后测试。"))]
 FAQ = [
  (("What do PN 10 or Class D mean?", "PN 10 বা Class D মানে কী?", "PN 10 或 Class D 是什么意思？"), ("They are pressure ratings. PN 10 pipe is rated for 10 bar, and Class D for 12 bar. A higher rating means a thicker wall.", "এগুলো প্রেশারের মাত্রা। PN 10 পাইপ ১০ বার এবং Class D পাইপ ১২ বার প্রেশারের জন্য। মাত্রা যত বেশি, দেয়াল তত পুরু।", "这是压力等级：PN 10 额定压力为 10 bar，Class D 为 12 bar。等级越高，管壁越厚。")),
@@ -137,6 +139,12 @@ FAQ = [
  (("How soon can I run water through a new joint?", "নতুন জোড়ায় কখন পানি ছাড়া যাবে?", "新接头多久后可以通水？"), ("Wait 24 hours before you test it.", "পরীক্ষার আগে ২৪ ঘণ্টা অপেক্ষা করুন।", "请等待 24 小时后再测试。")),
 ]
 QUAL = {
+ "read_h": ("Read the pipe before you buy it", "কেনার আগে পাইপের লেখা পড়ুন", "购买前，先看管身标识"),
+ "read_p": ("PCL prints the details on the pipe as it leaves the line. Select a mark to see what it tells you.", "পাইপ তৈরির সময়ই তার গায়ে সব তথ্য ছাপা হয়। কোনো চিহ্নে চাপুন, অর্থ দেখুন।", "管材下线时即喷印产品信息。点击任一标识，查看其含义。"),
+ "read_n": ("Example based on a 110 mm pipe filmed on our line. The details change with each size and type.", "আমাদের কারখানায় ধারণ করা একটি ১১০ মিমি পাইপের আদলে উদাহরণ। মাপ ও ধরনভেদে তথ্য বদলায়।", "示例取自生产线上拍摄的 110 mm 管材。不同规格和类型，标识内容会有所不同。"),
+ "tender_h": ("Buying for a tender or project?", "টেন্ডার বা প্রকল্পের জন্য কিনছেন?", "用于投标或工程项目？"),
+ "tender_p": ("Send these four details and we can answer in one reply.", "এই চারটি তথ্য পাঠান, এক উত্তরেই সব জানাতে পারব।", "请提供以下四项信息，便于我们一次性答复。"),
+ "std_p": ("Our machinery can produce uPVC pipe to each of these.", "আমাদের যন্ত্রপাতিতে এর প্রতিটি মানে ইউপিভিসি পাইপ তৈরি করা যায়।", "我们的设备可按以下各项标准生产 UPVC 管材。"),
  "title": ("Quality, ISO certificates and BSTI licence | PCL Plastics", "মান, আইএসও সনদ ও বিএসটিআই লাইসেন্স | পিসিএল প্লাস্টিকস", "质量、ISO 证书与 BSTI 许可 | PCL Plastics"),
  "desc": ("Standards PCL pipes are made to, tests at BUET and RUET, and copies of our ISO 9001, 14001 and 45001 certificates and BSTI licence.", "পিসিএল পাইপের মান, বুয়েট ও রুয়েটের পরীক্ষা এবং আইএসও ৯০০১, ১৪০০১, ৪৫০০১ সনদ ও বিএসটিআই লাইসেন্সের কপি।", "PCL 管材执行标准、BUET 与 RUET 检测，以及 ISO 9001、14001、45001 证书和 BSTI 许可副本。"),
  "h1": ("Quality you can check", "মান, যা যাচাই করা যায়", "可查证的质量"), "p": ("The standards we build to, who has tested our pipe, and the paperwork behind it.", "আমরা কোন মান মেনে তৈরি করি, কে পরীক্ষা করেছে, আর তার কাগজপত্র।", "我们执行的标准、检测机构及相关文件。"),
@@ -147,6 +155,7 @@ QUAL = {
 STDS = [("BDS 1496", ("Bangladesh standard for uPVC pipe", "ইউপিভিসি পাইপের বাংলাদেশ মান", "孟加拉国 UPVC 管标准")), ("BS 3505", ("British standard for cold drinking-water pressure pipe", "ঠান্ডা খাবার পানির প্রেশার পাইপের ব্রিটিশ মান", "英国冷饮用水压力管标准")), ("ISO 4422", ("International standard for uPVC water-supply pipe", "পানি সরবরাহের ইউপিভিসি পাইপের আন্তর্জাতিক মান", "国际供水用 UPVC 管标准")), ("SS 213", ("Singapore standard for uPVC pipe", "ইউপিভিসি পাইপের সিঙ্গাপুর মান", "新加坡 UPVC 管标准"))]
 CERTK = {"q": ("Quality management system", "মান ব্যবস্থাপনা", "质量管理体系"), "e": ("Environmental management system", "পরিবেশ ব্যবস্থাপনা", "环境管理体系"), "s": ("Occupational health and safety", "পেশাগত স্বাস্থ্য ও নিরাপত্তা", "职业健康与安全"), "b": ("Licence for uPVC pipe", "ইউপিভিসি পাইপের লাইসেন্স", "UPVC 管许可")}
 ABOUT = {
+ "ban_p": ("Tube-wells and pumps came first, in 1985. A modern uPVC pipe plant followed in 2009.", "১৯৮৫ সালে শুরু নলকূপ ও পাম্প দিয়ে। ২০০৯ সালে যোগ হয় আধুনিক ইউপিভিসি পাইপ কারখানা।", "1985 年从手压井和水泵起步，2009 年建成现代化 UPVC 管材工厂。"),
  "title": ("About PCL Plastics | Pipe and tube-well maker in Bogura since 1985", "আমাদের কথা | ১৯৮৫ সাল থেকে বগুড়ার পিসিএল প্লাস্টিকস", "关于 PCL Plastics | 创立于 1985 年的博格拉管材与手压井制造商"),
  "desc": ("How PCL grew from tube-wells and pumps in 1985 to a modern uPVC pipe plant, with its sister concern Northern Engineering Works.", "১৯৮৫ সালের নলকূপ ও পাম্প থেকে আধুনিক ইউপিভিসি পাইপ কারখানা, সঙ্গে সহযোগী প্রতিষ্ঠান নর্দান ইঞ্জিনিয়ারিং ওয়ার্কস।", "PCL 从 1985 年的手压井与水泵起步，发展为现代化 UPVC 管材工厂，并设有姊妹企业 Northern Engineering Works。"),
  "h1": ("From hand pumps to pipelines", "নলকূপ থেকে পাইপলাইন", "从手压井到输水管线"), "p": ("PCL was founded in 1985 and built a marketing network that reaches the whole country. People first knew us for tube-wells, pumps, rice hullers and engine liners. Today they know us for pipe as well.", "পিসিএল প্রতিষ্ঠিত হয় ১৯৮৫ সালে, এরপর গড়ে তোলে দেশজোড়া বিপণন নেটওয়ার্ক। মানুষ প্রথমে আমাদের চিনেছে নলকূপ, পাম্প, রাইস হলার ও ইঞ্জিনের লাইনার দিয়ে। আজ চেনে পাইপ দিয়েও।", "PCL 创立于 1985 年，建立了覆盖全国的销售网络。人们最初因手压井、水泵、碾米机和发动机缸套认识我们，如今也因管材而熟知我们。"),
@@ -158,6 +167,7 @@ TIME = [("1985", ("PCL is founded", "পিসিএলের যাত্রা
  ("2012", ("First ISO 9001 approval", "প্রথম আইএসও ৯০০১ অনুমোদন", "首次通过 ISO 9001"), ("PCL Group’s quality system is approved by American Global Standards.", "আমেরিকান গ্লোবাল স্ট্যান্ডার্ডস পিসিএল গ্রুপের মান ব্যবস্থাপনা অনুমোদন করে।", "PCL 集团质量体系获 American Global Standards 认可。")),
  ("2020", ("ISO 14001 and ISO 45001", "আইএসও ১৪০০১ ও ৪৫০০১", "ISO 14001 与 ISO 45001"), ("Environmental and workplace-safety systems are assessed alongside quality.", "মানের পাশাপাশি পরিবেশ ও কর্মস্থলের নিরাপত্তা ব্যবস্থাও মূল্যায়িত হয়।", "环境与职业安全体系同期通过评审。"))]
 CON = {
+ "map_h": ("Find the factory", "কারখানার ঠিকানা", "工厂位置"), "dir": ("Get directions", "পথ দেখুন", "获取路线"), "map_t": ("Map showing PCL Plastics in Bogura", "মানচিত্রে বগুড়ার পিসিএল প্লাস্টিকস", "PCL Plastics 博格拉工厂位置地图"),
  "title": ("Contact PCL Plastics | Price enquiries, dealers and projects", "যোগাযোগ | দাম, ডিলারশিপ ও প্রকল্প | পিসিএল প্লাস্টিকস", "联系 PCL Plastics | 询价、经销与项目合作"),
  "desc": ("Call or write to PCL Plastics in Bogura, Bangladesh for prices, dealer supply and project orders of pipes, fittings, tube-wells and pumps.", "পাইপ, ফিটিংস, নলকূপ ও পাম্পের দাম, ডিলার সরবরাহ বা প্রকল্পের অর্ডারের জন্য বগুড়ার পিসিএল প্লাস্টিকসে যোগাযোগ করুন।", "如需管材、管件、手压井和水泵的报价、经销或项目订单，请联系孟加拉国博格拉 PCL Plastics。"),
  "h1": ("Talk to the factory", "সরাসরি কারখানায় কথা বলুন", "直接联系工厂"), "p": ("Calling is the quickest way to get a price. You can also write an enquiry here and send it from your own email or phone.", "দাম জানার দ্রুততম উপায় ফোন করা। চাইলে এখানে লিখে নিজের ইমেইল বা ফোন থেকেও পাঠাতে পারেন।", "致电是最快的询价方式。您也可在此填写询价内容，用自己的邮箱或手机发送。"),
@@ -167,3 +177,19 @@ CON = {
  "err": ("Add your name and phone number so we can reply.", "উত্তর দেওয়ার জন্য আপনার নাম ও ফোন নম্বর দিন।", "请填写姓名和电话，便于我们回复。"), "copied": ("Copied. Paste it into any message.", "কপি হয়েছে। যেকোনো মেসেজে পেস্ট করুন।", "已复制，可粘贴到任意消息中。"), "opened": ("Your app should now be open. If it is not, copy the text instead.", "আপনার অ্যাপ খুলে যাওয়ার কথা। না খুললে লেখা কপি করুন।", "应用应已打开；如未打开，请改用复制文字。"), "subject": ("Enquiry for PCL Plastics", "পিসিএল প্লাস্টিকসে অনুসন্ধান", "PCL Plastics 询价"), "map": ("Open in Google Maps", "গুগল ম্যাপে দেখুন", "在谷歌地图中打开"),
 }
 NF = {"title": ("Page not found | PCL Plastics", "", ""), "h": ("This pipe leads nowhere", "এই পাতাটি পাওয়া যায়নি", "页面不存在"), "p": ("The page may have moved. Try the home page or the product list.", "পাতাটি সরানো হয়ে থাকতে পারে। হোম পাতায় ফিরে যান।", "页面可能已移动，请返回首页。")}
+
+# quality page: the printed line on a pipe. (key, printed text, heading, explanation)
+MARKS = [
+ ("seal", "", ("The PCL seal", "পিসিএল সিল", "PCL 印章"), ("Look for this first. It shows the pipe came from our plant.", "সবার আগে এটি দেখুন। এটি থাকলে বুঝবেন পাইপটি আমাদের কারখানার।", "首先认准此标志，它表明管材出自本厂。")),
+ ("mat", "uPVC PIPE", ("The material", "উপাদান", "材质"), ("Unplasticised PVC, the rigid grade used for water, drainage and wells.", "আনপ্লাস্টিসাইজড পিভিসি, যা পানি সরবরাহ, নিষ্কাশন ও নলকূপে ব্যবহারের শক্ত ধরন।", "硬聚氯乙烯，适用于给水、排水和水井的硬质材料。")),
+ ("size", "110 mm × 20′", ("Size and length", "মাপ ও দৈর্ঘ্য", "规格与长度"), ("The pipe size in millimetres, then the length in feet. Check both against your order.", "প্রথমে মিলিমিটারে পাইপের মাপ, তারপর ফুটে দৈর্ঘ্য। অর্ডারের সঙ্গে দুটিই মিলিয়ে নিন।", "先是以毫米表示的管径，后是以英尺表示的长度。请与订单核对。")),
+ ("wall", "2.75 mm", ("Wall thickness", "দেয়ালের পুরুত্ব", "壁厚"), ("Two pipes of the same size can have different walls. Compare this figure with the size tables.", "একই মাপের দুটি পাইপের দেয়াল আলাদা হতে পারে। মাপের তালিকার সঙ্গে মিলিয়ে দেখুন।", "同一管径可有不同壁厚。请将此数值与规格表对照。")),
+ ("bsti", "BSTI", ("The BSTI mark", "বিএসটিআই চিহ্ন", "BSTI 标志"), ("BSTI is the national standards body. Its mark is printed on pipe made under its licence.", "বিএসটিআই জাতীয় মান সংস্থা। তাদের লাইসেন্সের আওতায় তৈরি পাইপে এই চিহ্ন ছাপা থাকে।", "BSTI 是孟加拉国国家标准机构。在其许可下生产的管材印有该标志。")),
+]
+TENDER = [
+ ("ruler", ("Standard and pressure class", "মান ও প্রেশার ক্লাস", "执行标准与压力等级"), ("For example, BS 3505 Class D", "যেমন, BS 3505 ক্লাস D", "例如 BS 3505 Class D")),
+ ("pipe", ("Size and quantity", "মাপ ও পরিমাণ", "规格与数量"), ("Diameter, length and number of pieces", "ব্যাস, দৈর্ঘ্য ও পিসের সংখ্যা", "管径、长度和件数")),
+ ("shield", ("Papers you need", "যেসব কাগজ লাগবে", "所需文件"), ("Current certificates, licence or test reports", "হালনাগাদ সনদ, লাইসেন্স বা পরীক্ষার প্রতিবেদন", "现行证书、许可证或检测报告")),
+ ("pin", ("Delivery place", "ডেলিভারির স্থান", "交货地点"), ("District, and the date you need it", "জেলা এবং কবে লাগবে", "所在地区及需要的日期")),
+]
+UNIS = [("BUET", ("Bangladesh University of Engineering and Technology, Dhaka", "বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়, ঢাকা", "孟加拉国工程技术大学，达卡")), ("RUET", ("Rajshahi University of Engineering & Technology, Rajshahi", "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়, রাজশাহী", "拉杰沙希工程技术大学，拉杰沙希"))]

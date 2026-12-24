@@ -7,6 +7,9 @@ bg.onclick=()=>menu(!top.classList.contains("open"));
 addEventListener("keydown",e=>{if(e.key==="Escape"&&top.classList.contains("open")){menu(false);bg.focus()}});
 matchMedia("(min-width:1021px)").addEventListener("change",e=>e.matches&&menu(false));
 const g=$(".gauge"),gp=()=>g.style.setProperty("--p",Math.min(1,scrollY/Math.max(1,root.scrollHeight-innerHeight)));addEventListener("scroll",gp,{passive:true});gp();
+/* banner: the photo drifts a little against the page, so the pipes keep their depth */
+const bn=$(".ban");if(bn&&!calm){let q=0;const st=(k,v)=>bn.style.setProperty(k,v);addEventListener("scroll",()=>{if(!q&&scrollY<900)q=requestAnimationFrame(()=>{q=0;st("--sy",Math.min(16,scrollY*.05).toFixed(1)+"px")})},{passive:true});
+ if(matchMedia("(pointer:fine)").matches)bn.addEventListener("pointermove",e=>{const r=bn.getBoundingClientRect();st("--mx",((e.clientX-r.left)/r.width*2-1).toFixed(3));st("--my",((e.clientY-r.top)/r.height*2-1).toFixed(3))})}
 /* keep icons still and clips unloaded while off screen */
 if("IntersectionObserver"in window){
  const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("off",!e.isIntersecting)),{rootMargin:"60px"});$$("svg.ic").forEach(i=>io.observe(i));

@@ -31,6 +31,7 @@ _I = {
  "cloth": '<path class="i-saw" d="M8 20c8-8 24-8 32 0v10c-8-6-24-6-32 0z"/><path class="w" d="M10 39h28"/>',
  "brush": '<g class="i-saw"><path d="M20 5h8v17h-8zM15 22h18v7H15z"/><path class="w" d="M17 29v9M22 29v11M27 29v11M31 29v9"/></g>',
  "join": '<path class="i-pushl" d="M4 17h15v14H4"/><path class="i-pushr" d="M44 14H26v20h18"/>',
+ "coat": '<path d="M4 17h17v14H4M44 13H29v22h15"/><path class="w i-saw" d="M10 17v14M15 17v14"/><path class="w" d="M34 13v5M39 13v5M34 30v5M39 30v5"/>',
  "copy": '<path d="M15 15h26v26H15z"/><path d="M33 15V7H7v26h8"/>',
  "arrow": '<path d="M8 24h31M27 12l12 12-12 12"/>', "menu": '<path d="M7 14h34M7 24h34M7 34h34"/>', "close": '<path d="M11 11l26 26M37 11L11 37"/>',
  "play": '<path d="M16 9l24 15-24 15z" fill="currentColor"/>', "sms": '<path d="M6 9h36v25H22l-9 8v-8H6z"/><path class="w i-tick" d="M15 21h2M23 21h2M31 21h2"/>',

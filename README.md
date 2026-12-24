@@ -22,3 +22,13 @@ python3 src/build.py
 
 1. Set `SITE_URL` in `src/config.py` to `https://pclplastics.com` and rebuild. This updates the sitemap, canonical links and language links.
 2. Add the domain under Settings > Pages, then point the domain's DNS at GitHub Pages.
+
+## Banners
+
+Every page opens with a fixed-size banner. Heights are set once, at the top of `assets/css/site.css`: `--ban0` for the home page and `--ban` for all other pages (phone heights are in the `max-width:720px` block).
+
+Pictures are `assets/img/ban-NAME.webp` (1920 px wide, subject on the right, dark on the left for the text) and `ban-NAME-s.webp` for phones. Which product uses which picture is the `BAN` list in `src/build.py`. The pipe and fitting scenes are 3D illustrations made for this site; the tube-well, pump and bathroom banners use PCL's own product photos.
+
+## Address and map
+
+The address text is `U["address"]` in `src/content.py`. The map, directions link and coordinates are `MAP_URL`, `MAP_DIR` and `MAP_EMBED` in `src/config.py`.
