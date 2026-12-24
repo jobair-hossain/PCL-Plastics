@@ -15,6 +15,7 @@ python3 src/build.py
 | `src/content.py` | All text, as (English, Bengali, Chinese) |
 | `src/data.py` | Pipe sizes, fitting codes, certificates, awards |
 | `src/config.py` | Site address, phone numbers, email |
+| `src/content.py` (`TEAM`) | Leadership names, roles and photos on the About page |
 | `src/icons.py`, `src/scene.py`, `src/drawings.py` | Animated icons, the homestead drawing, fitting dimension drawings |
 | `assets/` | Styles, script, images, video |
 

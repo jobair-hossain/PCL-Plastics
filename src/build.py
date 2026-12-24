@@ -108,7 +108,7 @@ def home(p):
 <button class="pumpbtn" type="button" aria-label="{t(HOME["pump_aria"])}"><span>{t(HOME["pump"])}</span></button></div>'''
     prt = "PCL uPVC PIPE&ensp;·&ensp;BDS 1496&ensp;·&ensp;BS 3505&ensp;·&ensp;ISO 4422&ensp;·&ensp;SS 213&ensp;·&ensp;SINCE 1985"
     hero = f'''<section class="hero"><div class="wrap hgrid"><div class="htext"><h2>{t(HOME["h1"])}</h2><p class="lead">{t(HOME["lead"])}</p><div class="acts">{p.btn(p.l("products/tube-wells/"), t(PMAP["tube-wells"]["name"]), "tubewell")}{p.btn(p.l("about/"), t(U["nav_about"]), "arrow", "ghost")}</div></div>{stage}</div>
-<div class="mainpipe" aria-hidden="true"><div class="print"><span>{prt}</span><span>{prt}</span><span>{prt}</span></div><div class="sight"><i></i></div></div></section>'''
+<div class="mainpipe" aria-hidden="true"><div class="print">{f"<span>{prt}</span>"*6}</div><div class="sight"><i></i></div></div></section>'''
     tabs = "".join(f'<button type="button" role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{"true" if i == 0 else "false"}" {"" if i == 0 else "tabindex=-1"} data-r="{k}">{icon(ic)}<span>{t(tb)}</span></button>' for i, (k, ic, tb, *_r) in enumerate(FIND))
     pans = "".join(f'''<div role="tabpanel" id="p-{k}" aria-labelledby="t-{k}"{"" if i == 0 else " hidden"}><h3>{t(h)}</h3><p>{t(tx)}</p><ul class="picks">{"".join(f'<li><a href="{p.l("products/"+s+"/")}">{p.img(PMAP[s]["imgs"][0], "", sizes="70px")}<span>{t(PMAP[s]["name"])}</span>{icon("arrow")}</a></li>' for s in sl)}</ul></div>''' for i, (k, ic, tb, h, tx, sl) in enumerate(FIND))
     find = f'''<section class="find sec"><div class="wrap"><div class="head"><h2>{t(HOME["find_h"])}</h2><p>{t(HOME["find_p"])}</p></div>
@@ -235,7 +235,9 @@ def catalogue(p):
 def about(p):
     t = p.t
     tl = "".join(f"<li><b>{p.n(y)}</b><h3>{t(h)}</h3><p>{t(x)}</p></li>" for y, h, x in TIME)
+    tm = "".join(f'<li><div class="ph">{p.img(ph, t(nm), sizes="260px") if ph else f"<b aria-hidden=true>{ini}</b>"}</div><div><h3>{t(nm)}</h3><p>{t(ro)}</p></div></li>' for nm, ro, ph, ini in TEAM)
     body = f'''{banner(p, "tunnel", t(ABOUT["h1"]), t(ABOUT["ban_p"]))}<section class="wrap abt"><div><h2>{t(HOME["film_h"])}</h2><p class="lead">{t(ABOUT["p"])}</p></div><figure>{p.img("pump-tubewell", "", lazy=False, sizes="(max-width:720px) 90vw, 560px")}</figure></section>
+<section class="wrap team"><h2>{t(TEAM_H)}</h2><ul>{tm}</ul></section>
 <section class="tl"><div class="wrap"><h2>{t(ABOUT["time_h"])}</h2><ol>{tl}</ol></div></section>
 <section class="sec wrap duo"><figure>{p.img("tube-wells-range", t(PMAP["tube-wells"]["name"]), sizes="(max-width:720px) 90vw, 600px")}</figure><div><h2>{t(ABOUT["new_h"])}</h2><p>{t(ABOUT["new_p"])}</p>{p.btn(p.l("products/tube-wells/"), t(PMAP["tube-wells"]["name"]), "tubewell")}</div></section>
 <section class="wrap duo rev"><figure>{p.img("pipe-ends", "", sizes="(max-width:720px) 90vw, 600px")}</figure><div><h2>{t(ABOUT["sp_h"])}</h2><p>{t(ABOUT["sp_p"])}</p>{p.btn(p.l("technical/"), t(HOME["tool_link"]), "ruler")}</div></section>{cta(p)}'''

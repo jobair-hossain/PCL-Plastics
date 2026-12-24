@@ -10,10 +10,11 @@ const g=$(".gauge"),gp=()=>g.style.setProperty("--p",Math.min(1,scrollY/Math.max
 /* banner: the photo drifts a little against the page, so the pipes keep their depth */
 const bn=$(".ban");if(bn&&!calm){let q=0;const st=(k,v)=>bn.style.setProperty(k,v);addEventListener("scroll",()=>{if(!q&&scrollY<900)q=requestAnimationFrame(()=>{q=0;st("--sy",Math.min(16,scrollY*.05).toFixed(1)+"px")})},{passive:true});
  if(matchMedia("(pointer:fine)").matches)bn.addEventListener("pointermove",e=>{const r=bn.getBoundingClientRect();st("--mx",((e.clientX-r.left)/r.width*2-1).toFixed(3));st("--my",((e.clientY-r.top)/r.height*2-1).toFixed(3))})}
-/* dark mode is the default; daylight mode is remembered on this device */
+/* daylight mode is the default; dark mode is remembered on this device */
 const md=$(".mode"),paint=()=>{const l=root.dataset.theme==="light",t=l?md.dataset.night:md.dataset.day;md.title=t;md.setAttribute("aria-label",t);$("meta[name=theme-color]").content=l?"#f7faf8":"#071918"};
 md.onclick=()=>{const n=root.dataset.theme==="light"?"dark":"light",go=()=>{root.dataset.theme=n;paint()};try{localStorage.setItem("pcl-theme",n)}catch{}document.startViewTransition&&!calm?document.startViewTransition(go):go()};paint();
 /* keep icons still and clips unloaded while off screen */
+$$(".mainpipe").forEach(m=>m.addEventListener("click",()=>m.classList.toggle("held")));
 if("IntersectionObserver"in window){
  const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("off",!e.isIntersecting)),{rootMargin:"60px"});$$("svg.ic").forEach(i=>io.observe(i));
  const save=navigator.connection&&navigator.connection.saveData;
